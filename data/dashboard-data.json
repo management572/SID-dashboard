@@ -4,21 +4,21 @@
   "defaultPeriod": "7d",
   "sample": false,
   "source": "SID",
-  "generatedAt": "2026-12-20T06:10:44+00:00",
-  "freshnessMin": 11,
+  "generatedAt": "2026-12-20T12:08:10+00:00",
+  "freshnessMin": 9,
   "periods": {
     "Today": {
       "dateRange": "20 Dec 2026 to 20 Dec 2026",
       "windowDays": 1,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 0,
+        "leadsToday": 7,
+        "leadsInRange": 7,
         "introsBookedToday": 1,
         "introsBookedInRange": 1,
-        "unworkedNow": 0,
-        "unworkedPastSla": 0,
+        "unworkedNow": 7,
+        "unworkedPastSla": 7,
         "speedToLeadMedianMin": null,
-        "dayOneCoverage": null,
+        "dayOneCoverage": 0.0,
         "formCompliance": null,
         "dialsLogged": null,
         "attemptsDialed": null,
@@ -33,14 +33,37 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
-      "clients": [],
+      "clients": [
+        {
+          "key": "ROC",
+          "label": "ROC",
+          "market": null,
+          "active": true,
+          "leads": 1,
+          "worked": 0,
+          "contacted": 0,
+          "booked": 0,
+          "shows": 0,
+          "workedPct": 0.0,
+          "connectRate": null,
+          "bookRate": null,
+          "showRate": null,
+          "speedToLeadMedianMin": null,
+          "lags": {
+            "leadToFirstAttempt": 0.0,
+            "leadToConnect": 72.0,
+            "connectToBooked": 12.3,
+            "bookedToHeld": null
+          }
+        }
+      ],
       "setters": [
         {
           "name": "Sophia",
@@ -141,7 +164,7 @@
           "2026-12-20"
         ],
         "leads": [
-          0
+          7
         ],
         "worked": [
           0
@@ -254,18 +277,27 @@
           }
         }
       ],
-      "insights": [],
+      "insights": [
+        {
+          "severity": "alert",
+          "headline": "7 leads unworked past the SLA",
+          "detail": "Inside floor hours, past 30 minutes with zero attempts.",
+          "metric": "unworkedPastSla",
+          "leadsAtRisk": 7,
+          "rank": 1
+        }
+      ],
       "prevDateRange": "19 Dec 2026 to 19 Dec 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 0,
+          "cur": 7,
           "prev": 42,
-          "pct": -1.0
+          "pct": -0.8333
         },
         "introsBookedToday": {
           "cur": 1,
@@ -273,14 +305,14 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 0,
+          "cur": 7,
           "prev": 19,
-          "pct": -1.0
+          "pct": -0.6316
         },
         "unworkedPastSla": {
-          "cur": 0,
+          "cur": 7,
           "prev": 19,
-          "pct": -1.0
+          "pct": -0.6316
         },
         "speedToLeadMedianMin": {
           "cur": null,
@@ -288,9 +320,9 @@
           "pct": null
         },
         "dayOneCoverage": {
-          "cur": null,
+          "cur": 0.0,
           "prev": 0.5476,
-          "pct": null
+          "pct": -1.0
         },
         "formCompliance": {
           "cur": null,
@@ -353,14 +385,14 @@
       "dateRange": "13 Dec 2026 to 20 Dec 2026",
       "windowDays": 7,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 324,
+        "leadsToday": 7,
+        "leadsInRange": 331,
         "introsBookedToday": 1,
         "introsBookedInRange": 66,
-        "unworkedNow": 89,
-        "unworkedPastSla": 89,
+        "unworkedNow": 96,
+        "unworkedPastSla": 96,
         "speedToLeadMedianMin": 705.0,
-        "dayOneCoverage": 0.7191,
+        "dayOneCoverage": 0.7039,
         "formCompliance": 0.0,
         "dialsLogged": 1374,
         "attemptsDialed": 576,
@@ -375,10 +407,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -388,14 +420,14 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 10,
-          "worked": 10,
-          "contacted": 10,
+          "leads": 11,
+          "worked": 11,
+          "contacted": 11,
           "booked": 6,
           "shows": 0,
           "workedPct": 1.0,
           "connectRate": 1.0,
-          "bookRate": 0.6,
+          "bookRate": 0.5455,
           "showRate": 0.0,
           "speedToLeadMedianMin": 528.5,
           "lags": {
@@ -718,7 +750,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           24,
@@ -3652,10 +3684,10 @@
         },
         {
           "severity": "alert",
-          "headline": "89 leads unworked past the SLA",
+          "headline": "96 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 89,
+          "leadsAtRisk": 96,
           "rank": 2
         },
         {
@@ -3678,14 +3710,14 @@
       "prevDateRange": "06 Dec 2026 to 13 Dec 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 324,
+          "cur": 331,
           "prev": 387,
-          "pct": -0.1628
+          "pct": -0.1447
         },
         "introsBookedToday": {
           "cur": 1,
@@ -3693,14 +3725,14 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 89,
+          "cur": 96,
           "prev": 92,
-          "pct": -0.0326
+          "pct": 0.0435
         },
         "unworkedPastSla": {
-          "cur": 89,
+          "cur": 96,
           "prev": 92,
-          "pct": -0.0326
+          "pct": 0.0435
         },
         "speedToLeadMedianMin": {
           "cur": 705.0,
@@ -3708,9 +3740,9 @@
           "pct": 0.0538
         },
         "dayOneCoverage": {
-          "cur": 0.7191,
+          "cur": 0.7039,
           "prev": 0.7209,
-          "pct": -0.0025
+          "pct": -0.0236
         },
         "formCompliance": {
           "cur": 0.0,
@@ -3773,14 +3805,14 @@
       "dateRange": "20 Nov 2026 to 20 Dec 2026",
       "windowDays": 30,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 1591,
+        "leadsToday": 7,
+        "leadsInRange": 1598,
         "introsBookedToday": 1,
         "introsBookedInRange": 229,
-        "unworkedNow": 421,
-        "unworkedPastSla": 421,
+        "unworkedNow": 428,
+        "unworkedPastSla": 428,
         "speedToLeadMedianMin": 695.0,
-        "dayOneCoverage": 0.6983,
+        "dayOneCoverage": 0.6952,
         "formCompliance": 0.0,
         "dialsLogged": 6950,
         "attemptsDialed": 1843,
@@ -3795,10 +3827,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -3830,12 +3862,12 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 48,
+          "leads": 49,
           "worked": 48,
           "contacted": 48,
           "booked": 11,
           "shows": 0,
-          "workedPct": 1.0,
+          "workedPct": 0.9796,
           "connectRate": 1.0,
           "bookRate": 0.2292,
           "showRate": 0.0,
@@ -4402,7 +4434,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           32,
@@ -9615,10 +9647,10 @@
         },
         {
           "severity": "alert",
-          "headline": "421 leads unworked past the SLA",
+          "headline": "428 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 421,
+          "leadsAtRisk": 428,
           "rank": 2
         },
         {
@@ -9641,14 +9673,14 @@
       "prevDateRange": "21 Oct 2026 to 20 Nov 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 1591,
+          "cur": 1598,
           "prev": 1476,
-          "pct": 0.0779
+          "pct": 0.0827
         },
         "introsBookedToday": {
           "cur": 1,
@@ -9656,24 +9688,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 421,
+          "cur": 428,
           "prev": 457,
-          "pct": -0.0788
+          "pct": -0.0635
         },
         "unworkedPastSla": {
-          "cur": 421,
+          "cur": 428,
           "prev": 457,
-          "pct": -0.0788
+          "pct": -0.0635
         },
         "speedToLeadMedianMin": {
           "cur": 695.0,
-          "prev": 629.5,
-          "pct": 0.1041
+          "prev": 619.0,
+          "pct": 0.1228
         },
         "dayOneCoverage": {
-          "cur": 0.6983,
+          "cur": 0.6952,
           "prev": 0.6606,
-          "pct": 0.0571
+          "pct": 0.0524
         },
         "formCompliance": {
           "cur": 0.0,
@@ -9687,18 +9719,18 @@
         },
         "dialsLogged": {
           "cur": 6950,
-          "prev": 1597,
-          "pct": 3.3519
+          "prev": 1590,
+          "pct": 3.3711
         },
         "attemptsDialed": {
           "cur": 1843,
-          "prev": 288,
-          "pct": 5.3993
+          "prev": 287,
+          "pct": 5.4216
         },
         "connectsInRange": {
           "cur": 3726,
-          "prev": 852,
-          "pct": 3.3732
+          "prev": 848,
+          "pct": 3.3939
         },
         "bookings": {
           "cur": 229,
@@ -9707,8 +9739,8 @@
         },
         "leadToConnectPct": {
           "cur": 0.5361,
-          "prev": 0.5335,
-          "pct": 0.0049
+          "prev": 0.5333,
+          "pct": 0.0053
         },
         "droppedCalls": {
           "cur": 313,
@@ -9717,8 +9749,8 @@
         },
         "talkTimeSec": {
           "cur": 337051,
-          "prev": 55831,
-          "pct": 5.037
+          "prev": 55735,
+          "pct": 5.0474
         },
         "avgDialDurationSec": {
           "cur": 54,
@@ -9734,16 +9766,16 @@
     },
     "MTD": {
       "dateRange": "01 Dec 2026 to 20 Dec 2026",
-      "windowDays": 19,
+      "windowDays": 20,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 980,
+        "leadsToday": 7,
+        "leadsInRange": 987,
         "introsBookedToday": 1,
         "introsBookedInRange": 156,
-        "unworkedNow": 254,
-        "unworkedPastSla": 254,
+        "unworkedNow": 261,
+        "unworkedPastSla": 261,
         "speedToLeadMedianMin": 688.0,
-        "dayOneCoverage": 0.7153,
+        "dayOneCoverage": 0.7102,
         "formCompliance": 0.0,
         "dialsLogged": 4516,
         "attemptsDialed": 1284,
@@ -9758,10 +9790,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -9837,14 +9869,14 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 26,
-          "worked": 26,
-          "contacted": 26,
+          "leads": 27,
+          "worked": 27,
+          "contacted": 27,
           "booked": 10,
           "shows": 0,
           "workedPct": 1.0,
           "connectRate": 1.0,
-          "bookRate": 0.3846,
+          "bookRate": 0.3704,
           "showRate": 0.0,
           "speedToLeadMedianMin": 654.0,
           "lags": {
@@ -10235,7 +10267,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           48,
@@ -14744,10 +14776,10 @@
         },
         {
           "severity": "alert",
-          "headline": "254 leads unworked past the SLA",
+          "headline": "261 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 254,
+          "leadsAtRisk": 261,
           "rank": 2
         },
         {
@@ -14770,14 +14802,14 @@
       "prevDateRange": "01 Nov 2026 to 20 Nov 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 980,
+          "cur": 987,
           "prev": 987,
-          "pct": -0.0071
+          "pct": 0.0
         },
         "introsBookedToday": {
           "cur": 1,
@@ -14785,24 +14817,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 254,
+          "cur": 261,
           "prev": 260,
-          "pct": -0.0231
+          "pct": 0.0038
         },
         "unworkedPastSla": {
-          "cur": 254,
+          "cur": 261,
           "prev": 260,
-          "pct": -0.0231
+          "pct": 0.0038
         },
         "speedToLeadMedianMin": {
           "cur": 688.0,
-          "prev": 651.0,
-          "pct": 0.0568
+          "prev": 648.0,
+          "pct": 0.0617
         },
         "dayOneCoverage": {
-          "cur": 0.7153,
+          "cur": 0.7102,
           "prev": 0.7052,
-          "pct": 0.0143
+          "pct": 0.0071
         },
         "formCompliance": {
           "cur": 0.0,
@@ -14816,18 +14848,18 @@
         },
         "dialsLogged": {
           "cur": 4516,
-          "prev": 1279,
-          "pct": 2.5309
+          "prev": 1272,
+          "pct": 2.5503
         },
         "attemptsDialed": {
           "cur": 1284,
-          "prev": 244,
-          "pct": 4.2623
+          "prev": 243,
+          "pct": 4.284
         },
         "connectsInRange": {
           "cur": 2457,
-          "prev": 685,
-          "pct": 2.5869
+          "prev": 681,
+          "pct": 2.6079
         },
         "bookings": {
           "cur": 156,
@@ -14836,8 +14868,8 @@
         },
         "leadToConnectPct": {
           "cur": 0.5441,
-          "prev": 0.5356,
-          "pct": 0.0159
+          "prev": 0.5354,
+          "pct": 0.0162
         },
         "droppedCalls": {
           "cur": 193,
@@ -14846,8 +14878,8 @@
         },
         "talkTimeSec": {
           "cur": 220196,
-          "prev": 39336,
-          "pct": 4.5978
+          "prev": 39240,
+          "pct": 4.6115
         },
         "avgDialDurationSec": {
           "cur": 55,
@@ -14863,34 +14895,34 @@
     },
     "QTD": {
       "dateRange": "01 Oct 2026 to 20 Dec 2026",
-      "windowDays": 80,
+      "windowDays": 81,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 4102,
+        "leadsToday": 7,
+        "leadsInRange": 4109,
         "introsBookedToday": 1,
         "introsBookedInRange": 585,
-        "unworkedNow": 1101,
-        "unworkedPastSla": 1101,
-        "speedToLeadMedianMin": 685.5,
-        "dayOneCoverage": 0.7001,
+        "unworkedNow": 1108,
+        "unworkedPastSla": 1108,
+        "speedToLeadMedianMin": 685.0,
+        "dayOneCoverage": 0.699,
         "formCompliance": 0.0,
-        "dialsLogged": 8863,
-        "attemptsDialed": 1877,
-        "connectsInRange": 4735,
+        "dialsLogged": 8856,
+        "attemptsDialed": 1876,
+        "connectsInRange": 4731,
         "bookings": 585,
         "leadToConnectPct": 0.5342,
         "droppedCalls": 444,
-        "talkTimeSec": 402891,
+        "talkTimeSec": 402795,
         "avgDialDurationSec": 51,
         "avgConnectDurationSec": 81,
-        "completedCalls": 7871,
+        "completedCalls": 7864,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -14944,12 +14976,12 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 110,
+          "leads": 111,
           "worked": 108,
           "contacted": 101,
           "booked": 22,
           "shows": 0,
-          "workedPct": 0.9818,
+          "workedPct": 0.973,
           "connectRate": 0.9352,
           "bookRate": 0.2178,
           "showRate": 0.0,
@@ -15540,13 +15572,13 @@
           "sidUserId": "ZyhQdAjohLeWSM9i0d3T",
           "role": null,
           "assigned": 376,
-          "attempts": 2510,
-          "dials": 2510,
-          "connects": 1731,
-          "connectRate": 0.6896,
-          "talkTimeSec": 106491,
+          "attempts": 2507,
+          "dials": 2507,
+          "connects": 1728,
+          "connectRate": 0.6893,
+          "talkTimeSec": 106436,
           "booked": 148,
-          "bookRate": 0.0855,
+          "bookRate": 0.0856,
           "shows": null,
           "showRate": null,
           "speedToLeadMedianMin": 583.0,
@@ -15633,22 +15665,22 @@
           "name": "Emma A",
           "userId": "pzeMaTtiI7vnhomwOwYW",
           "named": true,
-          "dials": 2295,
+          "dials": 2294,
           "connects": 833
         },
         {
           "name": "Maya Ahmed",
           "userId": "JWCZpIdcMd6aAHzW6laO",
           "named": true,
-          "dials": 1905,
+          "dials": 1903,
           "connects": 614
         },
         {
           "name": "Mary Lim",
           "userId": "bYLYdQbnXPT1Y1y2NtlE",
           "named": true,
-          "dials": 1867,
-          "connects": 1347
+          "dials": 1866,
+          "connects": 1346
         }
       ],
       "timeseries": {
@@ -15714,7 +15746,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           32,
@@ -15943,17 +15975,17 @@
           0
         ],
         "totals": {
-          "dials": 8863,
-          "attempts": 1877,
-          "connects": 4735,
+          "dials": 8856,
+          "attempts": 1876,
+          "connects": 4731,
           "dropped": 444,
           "bookings": 585
         },
         "rates": {
           "connectRate": 0.5342,
-          "answerRate": 0.8881,
+          "answerRate": 0.888,
           "dropRate": 0.0501,
-          "bookingRate": 0.1235
+          "bookingRate": 0.1237
         }
       },
       "numbers": [
@@ -16172,27 +16204,27 @@
         {
           "number": "+17705018424",
           "state": "GA",
-          "dials": 272,
-          "attempts": 51,
-          "connects": 162,
-          "connectRate": 0.5956,
+          "dials": 265,
+          "attempts": 50,
+          "connects": 158,
+          "connectRate": 0.5962,
           "bookings": 7,
-          "bookRate": 0.0432,
+          "bookRate": 0.0443,
           "failed": 16,
-          "failRate": 0.0588,
+          "failRate": 0.0604,
           "inbound": 28,
-          "talkTimeSec": 10293,
-          "avgDurationSec": 44.39506172839506,
+          "talkTimeSec": 10220,
+          "avgDurationSec": 45.30508474576271,
           "setters": 5,
           "clientCount": 2,
           "topClient": "ACL",
           "clients": [
             {
               "key": "ACL",
-              "dials": 271,
-              "connects": 161,
+              "dials": 264,
+              "connects": 157,
               "bookings": 7,
-              "connectRate": 0.5941
+              "connectRate": 0.5947
             },
             {
               "key": "ACI",
@@ -21157,15 +21189,15 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 4735,
+          "leadsAtRisk": 4731,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1101 leads unworked past the SLA",
+          "headline": "1108 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1101,
+          "leadsAtRisk": 1108,
           "rank": 2
         },
         {
@@ -21188,14 +21220,14 @@
       "prevDateRange": "01 Jul 2026 to 19 Sep 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 4102,
+          "cur": 4109,
           "prev": 2497,
-          "pct": 0.6428
+          "pct": 0.6456
         },
         "introsBookedToday": {
           "cur": 1,
@@ -21203,24 +21235,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 1101,
+          "cur": 1108,
           "prev": 233,
-          "pct": 3.7253
+          "pct": 3.7554
         },
         "unworkedPastSla": {
-          "cur": 1101,
+          "cur": 1108,
           "prev": 233,
-          "pct": 3.7253
+          "pct": 3.7554
         },
         "speedToLeadMedianMin": {
-          "cur": 685.5,
+          "cur": 685.0,
           "prev": 617.5,
-          "pct": 0.1101
+          "pct": 0.1093
         },
         "dayOneCoverage": {
-          "cur": 0.7001,
+          "cur": 0.699,
           "prev": 0.8714,
-          "pct": -0.1966
+          "pct": -0.1978
         },
         "formCompliance": {
           "cur": 0.0,
@@ -21233,19 +21265,19 @@
           "pct": 0.0
         },
         "dialsLogged": {
-          "cur": 8863,
+          "cur": 8856,
           "prev": 931,
-          "pct": 8.5199
+          "pct": 8.5124
         },
         "attemptsDialed": {
-          "cur": 1877,
+          "cur": 1876,
           "prev": 121,
-          "pct": 14.5124
+          "pct": 14.5041
         },
         "connectsInRange": {
-          "cur": 4735,
+          "cur": 4731,
           "prev": 281,
-          "pct": 15.8505
+          "pct": 15.8363
         },
         "bookings": {
           "cur": 585,
@@ -21263,9 +21295,9 @@
           "pct": 2.0833
         },
         "talkTimeSec": {
-          "cur": 402891,
+          "cur": 402795,
           "prev": 26461,
-          "pct": 14.2258
+          "pct": 14.2222
         },
         "avgDialDurationSec": {
           "cur": 51,
@@ -21281,34 +21313,34 @@
     },
     "YTD": {
       "dateRange": "01 Jan 2026 to 20 Dec 2026",
-      "windowDays": 353,
+      "windowDays": 354,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 7107,
+        "leadsToday": 7,
+        "leadsInRange": 7114,
         "introsBookedToday": 1,
         "introsBookedInRange": 1435,
-        "unworkedNow": 1382,
-        "unworkedPastSla": 1382,
-        "speedToLeadMedianMin": 681.5,
-        "dayOneCoverage": 0.7739,
+        "unworkedNow": 1389,
+        "unworkedPastSla": 1389,
+        "speedToLeadMedianMin": 681.0,
+        "dayOneCoverage": 0.7731,
         "formCompliance": 0.0,
-        "dialsLogged": 10029,
-        "attemptsDialed": 1911,
-        "connectsInRange": 5110,
+        "dialsLogged": 10022,
+        "attemptsDialed": 1910,
+        "connectsInRange": 5106,
         "bookings": 1435,
         "leadToConnectPct": 0.5095,
         "droppedCalls": 600,
-        "talkTimeSec": 435360,
+        "talkTimeSec": 435264,
         "avgDialDurationSec": 50,
         "avgConnectDurationSec": 81,
-        "completedCalls": 8808,
+        "completedCalls": 8801,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -21362,13 +21394,13 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 235,
-          "worked": 235,
+          "leads": 236,
+          "worked": 236,
           "contacted": 172,
           "booked": 49,
           "shows": 0,
           "workedPct": 1.0,
-          "connectRate": 0.7319,
+          "connectRate": 0.7288,
           "bookRate": 0.2849,
           "showRate": 0.0,
           "speedToLeadMedianMin": 0.0,
@@ -22156,13 +22188,13 @@
           "sidUserId": "ZyhQdAjohLeWSM9i0d3T",
           "role": null,
           "assigned": 408,
-          "attempts": 2933,
-          "dials": 2933,
-          "connects": 1880,
-          "connectRate": 0.641,
-          "talkTimeSec": 114536,
+          "attempts": 2930,
+          "dials": 2930,
+          "connects": 1877,
+          "connectRate": 0.6406,
+          "talkTimeSec": 114481,
           "booked": 428,
-          "bookRate": 0.2277,
+          "bookRate": 0.228,
           "shows": null,
           "showRate": null,
           "speedToLeadMedianMin": 551.0,
@@ -22249,21 +22281,21 @@
           "name": "Emma A",
           "userId": "pzeMaTtiI7vnhomwOwYW",
           "named": true,
-          "dials": 2489,
+          "dials": 2488,
           "connects": 889
         },
         {
           "name": "Mary Lim",
           "userId": "bYLYdQbnXPT1Y1y2NtlE",
           "named": true,
-          "dials": 2207,
-          "connects": 1450
+          "dials": 2206,
+          "connects": 1449
         },
         {
           "name": "Maya Ahmed",
           "userId": "JWCZpIdcMd6aAHzW6laO",
           "named": true,
-          "dials": 1986,
+          "dials": 1984,
           "connects": 630
         },
         {
@@ -22365,7 +22397,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           32,
@@ -22594,17 +22626,17 @@
           0
         ],
         "totals": {
-          "dials": 10029,
-          "attempts": 1911,
-          "connects": 5110,
+          "dials": 10022,
+          "attempts": 1910,
+          "connects": 5106,
           "dropped": 600,
           "bookings": 1435
         },
         "rates": {
           "connectRate": 0.5095,
-          "answerRate": 0.8783,
-          "dropRate": 0.0598,
-          "bookingRate": 0.2808
+          "answerRate": 0.8782,
+          "dropRate": 0.0599,
+          "bookingRate": 0.281
         }
       },
       "numbers": [
@@ -22853,45 +22885,6 @@
           }
         },
         {
-          "number": "+17705018424",
-          "state": "GA",
-          "dials": 278,
-          "attempts": 51,
-          "connects": 164,
-          "connectRate": 0.5899,
-          "bookings": 7,
-          "bookRate": 0.0427,
-          "failed": 16,
-          "failRate": 0.0576,
-          "inbound": 28,
-          "talkTimeSec": 10349,
-          "avgDurationSec": 43.610441767068274,
-          "setters": 5,
-          "clientCount": 2,
-          "topClient": "ACL",
-          "clients": [
-            {
-              "key": "ACL",
-              "dials": 277,
-              "connects": 163,
-              "bookings": 7,
-              "connectRate": 0.5884
-            },
-            {
-              "key": "ACI",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-19T22:52:03.596000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+15612476360",
           "state": "FL",
           "dials": 275,
@@ -22939,6 +22932,45 @@
             }
           ],
           "lastUsed": "2026-12-19T21:59:31.867000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+17705018424",
+          "state": "GA",
+          "dials": 271,
+          "attempts": 50,
+          "connects": 160,
+          "connectRate": 0.5904,
+          "bookings": 7,
+          "bookRate": 0.0437,
+          "failed": 16,
+          "failRate": 0.059,
+          "inbound": 28,
+          "talkTimeSec": 10276,
+          "avgDurationSec": 44.47520661157025,
+          "setters": 5,
+          "clientCount": 2,
+          "topClient": "ACL",
+          "clients": [
+            {
+              "key": "ACL",
+              "dials": 270,
+              "connects": 159,
+              "bookings": 7,
+              "connectRate": 0.5889
+            },
+            {
+              "key": "ACI",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-19T22:52:03.596000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -28470,15 +28502,15 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 5110,
+          "leadsAtRisk": 5106,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1382 leads unworked past the SLA",
+          "headline": "1389 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1382,
+          "leadsAtRisk": 1389,
           "rank": 2
         },
         {
@@ -28501,12 +28533,12 @@
       "prevDateRange": "01 Jan 2025 to 20 Dec 2025",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 7,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 7107,
+          "cur": 7114,
           "prev": 0,
           "pct": null
         },
@@ -28516,22 +28548,22 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 1382,
+          "cur": 1389,
           "prev": 0,
           "pct": null
         },
         "unworkedPastSla": {
-          "cur": 1382,
+          "cur": 1389,
           "prev": 0,
           "pct": null
         },
         "speedToLeadMedianMin": {
-          "cur": 681.5,
+          "cur": 681.0,
           "prev": null,
           "pct": null
         },
         "dayOneCoverage": {
-          "cur": 0.7739,
+          "cur": 0.7731,
           "prev": null,
           "pct": null
         },
@@ -28546,17 +28578,17 @@
           "pct": 0.0
         },
         "dialsLogged": {
-          "cur": 10029,
+          "cur": 10022,
           "prev": null,
           "pct": null
         },
         "attemptsDialed": {
-          "cur": 1911,
+          "cur": 1910,
           "prev": null,
           "pct": null
         },
         "connectsInRange": {
-          "cur": 5110,
+          "cur": 5106,
           "prev": 0,
           "pct": null
         },
@@ -28576,7 +28608,7 @@
           "pct": null
         },
         "talkTimeSec": {
-          "cur": 435360,
+          "cur": 435264,
           "prev": null,
           "pct": null
         },
@@ -28594,34 +28626,34 @@
     },
     "All": {
       "dateRange": "01 Jan 2000 to 20 Dec 2026",
-      "windowDays": 9850,
+      "windowDays": 9851,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 7107,
+        "leadsToday": 7,
+        "leadsInRange": 7114,
         "introsBookedToday": 1,
         "introsBookedInRange": 1435,
-        "unworkedNow": 1382,
-        "unworkedPastSla": 1382,
-        "speedToLeadMedianMin": 681.5,
-        "dayOneCoverage": 0.7739,
+        "unworkedNow": 1389,
+        "unworkedPastSla": 1389,
+        "speedToLeadMedianMin": 681.0,
+        "dayOneCoverage": 0.7731,
         "formCompliance": 0.0,
-        "dialsLogged": 10029,
-        "attemptsDialed": 1911,
-        "connectsInRange": 5110,
+        "dialsLogged": 10022,
+        "attemptsDialed": 1910,
+        "connectsInRange": 5106,
         "bookings": 1435,
         "leadToConnectPct": 0.5095,
         "droppedCalls": 600,
-        "talkTimeSec": 435360,
+        "talkTimeSec": 435264,
         "avgDialDurationSec": 50,
         "avgConnectDurationSec": 81,
-        "completedCalls": 8808,
+        "completedCalls": 8801,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 61,
-          "p2": 96,
-          "p3": 1058,
-          "p4": 893
+          "p1": 64,
+          "p2": 97,
+          "p3": 1061,
+          "p4": 894
         },
         "onFloorNow": null
       },
@@ -28675,13 +28707,13 @@
           "label": "ROC",
           "market": null,
           "active": true,
-          "leads": 235,
-          "worked": 235,
+          "leads": 236,
+          "worked": 236,
           "contacted": 172,
           "booked": 49,
           "shows": 0,
           "workedPct": 1.0,
-          "connectRate": 0.7319,
+          "connectRate": 0.7288,
           "bookRate": 0.2849,
           "showRate": 0.0,
           "speedToLeadMedianMin": 0.0,
@@ -29469,13 +29501,13 @@
           "sidUserId": "ZyhQdAjohLeWSM9i0d3T",
           "role": null,
           "assigned": 408,
-          "attempts": 2933,
-          "dials": 2933,
-          "connects": 1880,
-          "connectRate": 0.641,
-          "talkTimeSec": 114536,
+          "attempts": 2930,
+          "dials": 2930,
+          "connects": 1877,
+          "connectRate": 0.6406,
+          "talkTimeSec": 114481,
           "booked": 428,
-          "bookRate": 0.2277,
+          "bookRate": 0.228,
           "shows": null,
           "showRate": null,
           "speedToLeadMedianMin": 551.0,
@@ -29562,21 +29594,21 @@
           "name": "Emma A",
           "userId": "pzeMaTtiI7vnhomwOwYW",
           "named": true,
-          "dials": 2489,
+          "dials": 2488,
           "connects": 889
         },
         {
           "name": "Mary Lim",
           "userId": "bYLYdQbnXPT1Y1y2NtlE",
           "named": true,
-          "dials": 2207,
-          "connects": 1450
+          "dials": 2206,
+          "connects": 1449
         },
         {
           "name": "Maya Ahmed",
           "userId": "JWCZpIdcMd6aAHzW6laO",
           "named": true,
-          "dials": 1986,
+          "dials": 1984,
           "connects": 630
         },
         {
@@ -29678,7 +29710,7 @@
           65,
           57,
           42,
-          0
+          7
         ],
         "worked": [
           32,
@@ -29907,17 +29939,17 @@
           0
         ],
         "totals": {
-          "dials": 10029,
-          "attempts": 1911,
-          "connects": 5110,
+          "dials": 10022,
+          "attempts": 1910,
+          "connects": 5106,
           "dropped": 600,
           "bookings": 1435
         },
         "rates": {
           "connectRate": 0.5095,
-          "answerRate": 0.8783,
-          "dropRate": 0.0598,
-          "bookingRate": 0.2808
+          "answerRate": 0.8782,
+          "dropRate": 0.0599,
+          "bookingRate": 0.281
         }
       },
       "numbers": [
@@ -30166,45 +30198,6 @@
           }
         },
         {
-          "number": "+17705018424",
-          "state": "GA",
-          "dials": 278,
-          "attempts": 51,
-          "connects": 164,
-          "connectRate": 0.5899,
-          "bookings": 7,
-          "bookRate": 0.0427,
-          "failed": 16,
-          "failRate": 0.0576,
-          "inbound": 28,
-          "talkTimeSec": 10349,
-          "avgDurationSec": 43.610441767068274,
-          "setters": 5,
-          "clientCount": 2,
-          "topClient": "ACL",
-          "clients": [
-            {
-              "key": "ACL",
-              "dials": 277,
-              "connects": 163,
-              "bookings": 7,
-              "connectRate": 0.5884
-            },
-            {
-              "key": "ACI",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-19T22:52:03.596000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+15612476360",
           "state": "FL",
           "dials": 275,
@@ -30252,6 +30245,45 @@
             }
           ],
           "lastUsed": "2026-12-19T21:59:31.867000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+17705018424",
+          "state": "GA",
+          "dials": 271,
+          "attempts": 50,
+          "connects": 160,
+          "connectRate": 0.5904,
+          "bookings": 7,
+          "bookRate": 0.0437,
+          "failed": 16,
+          "failRate": 0.059,
+          "inbound": 28,
+          "talkTimeSec": 10276,
+          "avgDurationSec": 44.47520661157025,
+          "setters": 5,
+          "clientCount": 2,
+          "topClient": "ACL",
+          "clients": [
+            {
+              "key": "ACL",
+              "dials": 270,
+              "connects": 159,
+              "bookings": 7,
+              "connectRate": 0.5889
+            },
+            {
+              "key": "ACI",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-19T22:52:03.596000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -35783,15 +35815,15 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 5110,
+          "leadsAtRisk": 5106,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1382 leads unworked past the SLA",
+          "headline": "1389 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1382,
+          "leadsAtRisk": 1389,
           "rank": 2
         },
         {
@@ -35921,7 +35953,7 @@
       "dials": 87
     },
     "APV": {
-      "contacts": 115,
+      "contacts": 117,
       "dials": 626
     },
     "ASC": {
@@ -36073,7 +36105,7 @@
       "dials": 420
     },
     "EVI": {
-      "contacts": 153,
+      "contacts": 157,
       "dials": 526
     },
     "FDH": {
@@ -36241,7 +36273,7 @@
       "dials": 292
     },
     "NED": {
-      "contacts": 11,
+      "contacts": 12,
       "dials": 9
     },
     "NJB": {
@@ -36261,7 +36293,7 @@
       "dials": 460
     },
     "NWI": {
-      "contacts": 15,
+      "contacts": 16,
       "dials": 83
     },
     "OBB": {
@@ -36341,7 +36373,7 @@
       "dials": 113
     },
     "ROC": {
-      "contacts": 268,
+      "contacts": 269,
       "dials": 1939
     },
     "SCS": {
@@ -36381,7 +36413,7 @@
       "dials": 1486
     },
     "SHY": {
-      "contacts": 136,
+      "contacts": 138,
       "dials": 440
     },
     "SIE": {
