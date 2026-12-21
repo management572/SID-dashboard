@@ -4,21 +4,21 @@
   "defaultPeriod": "7d",
   "sample": false,
   "source": "SID",
-  "generatedAt": "2026-12-21T00:28:13+00:00",
-  "freshnessMin": 10,
+  "generatedAt": "2026-12-21T06:15:40+00:00",
+  "freshnessMin": 9,
   "periods": {
     "Today": {
       "dateRange": "21 Dec 2026 to 21 Dec 2026",
       "windowDays": 1,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 0,
+        "leadsToday": 2,
+        "leadsInRange": 2,
         "introsBookedToday": 16,
         "introsBookedInRange": 16,
-        "unworkedNow": 0,
-        "unworkedPastSla": 0,
+        "unworkedNow": 2,
+        "unworkedPastSla": 2,
         "speedToLeadMedianMin": 720.0,
-        "dayOneCoverage": null,
+        "dayOneCoverage": 0.0,
         "formCompliance": 0.0,
         "dialsLogged": 5,
         "attemptsDialed": 5,
@@ -33,10 +33,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -216,7 +216,7 @@
           "2026-12-21"
         ],
         "leads": [
-          0
+          2
         ],
         "worked": [
           0
@@ -420,24 +420,32 @@
       "insights": [
         {
           "severity": "alert",
+          "headline": "2 leads unworked past the SLA",
+          "detail": "Inside floor hours, past 30 minutes with zero attempts.",
+          "metric": "unworkedPastSla",
+          "leadsAtRisk": 2,
+          "rank": 1
+        },
+        {
+          "severity": "alert",
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
           "leadsAtRisk": 1,
-          "rank": 1
+          "rank": 2
         }
       ],
       "prevDateRange": "20 Dec 2026 to 20 Dec 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 0,
-          "prev": 71,
-          "pct": -1.0
+          "cur": 2,
+          "prev": 85,
+          "pct": -0.9765
         },
         "introsBookedToday": {
           "cur": 16,
@@ -445,14 +453,14 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 0,
-          "prev": 20,
-          "pct": -1.0
+          "cur": 2,
+          "prev": 34,
+          "pct": -0.9412
         },
         "unworkedPastSla": {
-          "cur": 0,
-          "prev": 20,
-          "pct": -1.0
+          "cur": 2,
+          "prev": 34,
+          "pct": -0.9412
         },
         "speedToLeadMedianMin": {
           "cur": 720.0,
@@ -460,9 +468,9 @@
           "pct": null
         },
         "dayOneCoverage": {
-          "cur": null,
-          "prev": 0.7183,
-          "pct": null
+          "cur": 0.0,
+          "prev": 0.6,
+          "pct": -1.0
         },
         "formCompliance": {
           "cur": 0.0,
@@ -525,14 +533,14 @@
       "dateRange": "14 Dec 2026 to 21 Dec 2026",
       "windowDays": 7,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 350,
+        "leadsToday": 2,
+        "leadsInRange": 366,
         "introsBookedToday": 16,
         "introsBookedInRange": 72,
-        "unworkedNow": 99,
-        "unworkedPastSla": 99,
+        "unworkedNow": 115,
+        "unworkedPastSla": 115,
         "speedToLeadMedianMin": 717.0,
-        "dayOneCoverage": 0.7114,
+        "dayOneCoverage": 0.6803,
         "formCompliance": 0.0,
         "dialsLogged": 1412,
         "attemptsDialed": 621,
@@ -547,10 +555,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -889,8 +897,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           54,
@@ -2665,7 +2673,7 @@
           "bookRate": 0.0,
           "failed": 0,
           "failRate": 0.0,
-          "inbound": 1,
+          "inbound": 0,
           "talkTimeSec": 16,
           "avgDurationSec": 6.363636363636363,
           "setters": 3,
@@ -2822,38 +2830,6 @@
           }
         },
         {
-          "number": "+15107216285",
-          "state": "CA",
-          "dials": 4,
-          "attempts": 3,
-          "connects": 2,
-          "connectRate": 0.5,
-          "bookings": 1,
-          "bookRate": 0.5,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 3,
-          "talkTimeSec": 568,
-          "avgDurationSec": 144.0,
-          "setters": 2,
-          "clientCount": 1,
-          "topClient": "CCX",
-          "clients": [
-            {
-              "key": "CCX",
-              "dials": 4,
-              "connects": 2,
-              "bookings": 1,
-              "connectRate": 0.5
-            }
-          ],
-          "lastUsed": "2026-12-20T22:26:36.117000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+14257286569",
           "state": "WA",
           "dials": 4,
@@ -2880,6 +2856,38 @@
             }
           ],
           "lastUsed": "2026-12-19T20:23:49.585000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+15107216285",
+          "state": "CA",
+          "dials": 4,
+          "attempts": 3,
+          "connects": 2,
+          "connectRate": 0.5,
+          "bookings": 1,
+          "bookRate": 0.5,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 568,
+          "avgDurationSec": 144.0,
+          "setters": 2,
+          "clientCount": 1,
+          "topClient": "CCX",
+          "clients": [
+            {
+              "key": "CCX",
+              "dials": 4,
+              "connects": 2,
+              "bookings": 1,
+              "connectRate": 0.5
+            }
+          ],
+          "lastUsed": "2026-12-20T22:26:36.117000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -3912,10 +3920,10 @@
         },
         {
           "severity": "alert",
-          "headline": "99 leads unworked past the SLA",
+          "headline": "115 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 99,
+          "leadsAtRisk": 115,
           "rank": 2
         },
         {
@@ -3938,14 +3946,14 @@
       "prevDateRange": "07 Dec 2026 to 14 Dec 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 350,
+          "cur": 366,
           "prev": 355,
-          "pct": -0.0141
+          "pct": 0.031
         },
         "introsBookedToday": {
           "cur": 16,
@@ -3953,24 +3961,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 99,
+          "cur": 115,
           "prev": 81,
-          "pct": 0.2222
+          "pct": 0.4198
         },
         "unworkedPastSla": {
-          "cur": 99,
+          "cur": 115,
           "prev": 81,
-          "pct": 0.2222
+          "pct": 0.4198
         },
         "speedToLeadMedianMin": {
           "cur": 717.0,
-          "prev": 636.0,
-          "pct": 0.1274
+          "prev": 622.0,
+          "pct": 0.1527
         },
         "dayOneCoverage": {
-          "cur": 0.7114,
+          "cur": 0.6803,
           "prev": 0.7324,
-          "pct": -0.0287
+          "pct": -0.0711
         },
         "formCompliance": {
           "cur": 0.0,
@@ -3984,18 +3992,18 @@
         },
         "dialsLogged": {
           "cur": 1412,
-          "prev": 1699,
-          "pct": -0.1689
+          "prev": 1628,
+          "pct": -0.1327
         },
         "attemptsDialed": {
           "cur": 621,
-          "prev": 564,
-          "pct": 0.1011
+          "prev": 543,
+          "pct": 0.1436
         },
         "connectsInRange": {
           "cur": 771,
-          "prev": 936,
-          "pct": -0.1763
+          "prev": 925,
+          "pct": -0.1665
         },
         "bookings": {
           "cur": 72,
@@ -4004,23 +4012,23 @@
         },
         "leadToConnectPct": {
           "cur": 0.546,
-          "prev": 0.5509,
-          "pct": -0.0089
+          "prev": 0.5682,
+          "pct": -0.0391
         },
         "droppedCalls": {
           "cur": 46,
-          "prev": 77,
-          "pct": -0.4026
+          "prev": 76,
+          "pct": -0.3947
         },
         "talkTimeSec": {
           "cur": 85873,
-          "prev": 79734,
-          "pct": 0.077
+          "prev": 78310,
+          "pct": 0.0966
         },
         "avgDialDurationSec": {
           "cur": 68,
-          "prev": 53,
-          "pct": 0.283
+          "prev": 54,
+          "pct": 0.2593
         },
         "avgConnectDurationSec": {
           "cur": 107,
@@ -4033,32 +4041,32 @@
       "dateRange": "21 Nov 2026 to 21 Dec 2026",
       "windowDays": 30,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 1606,
+        "leadsToday": 2,
+        "leadsInRange": 1622,
         "introsBookedToday": 16,
         "introsBookedInRange": 245,
-        "unworkedNow": 420,
-        "unworkedPastSla": 420,
-        "speedToLeadMedianMin": 695.5,
-        "dayOneCoverage": 0.703,
+        "unworkedNow": 436,
+        "unworkedPastSla": 436,
+        "speedToLeadMedianMin": 695.0,
+        "dayOneCoverage": 0.6961,
         "formCompliance": 0.0,
-        "dialsLogged": 6772,
-        "attemptsDialed": 1852,
-        "connectsInRange": 3631,
+        "dialsLogged": 6697,
+        "attemptsDialed": 1795,
+        "connectsInRange": 3575,
         "bookings": 245,
-        "leadToConnectPct": 0.5362,
-        "droppedCalls": 306,
-        "talkTimeSec": 335607,
+        "leadToConnectPct": 0.5338,
+        "droppedCalls": 297,
+        "talkTimeSec": 332607,
         "avgDialDurationSec": 55,
-        "avgConnectDurationSec": 88,
-        "completedCalls": 6058,
+        "avgConnectDurationSec": 89,
+        "completedCalls": 5995,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -4476,7 +4484,7 @@
           "speedToLeadMedianMin": null,
           "lags": {
             "leadToFirstAttempt": 0.0,
-            "leadToConnect": 120.0,
+            "leadToConnect": 156.0,
             "connectToBooked": 24.0,
             "bookedToHeld": null
           }
@@ -4595,8 +4603,8 @@
           "name": "Mary Lim",
           "userId": "bYLYdQbnXPT1Y1y2NtlE",
           "named": true,
-          "dials": 1279,
-          "connects": 979
+          "dials": 1204,
+          "connects": 923
         }
       ],
       "timeseries": {
@@ -4661,8 +4669,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           46,
@@ -4891,17 +4899,17 @@
           1
         ],
         "totals": {
-          "dials": 6772,
-          "attempts": 1852,
-          "connects": 3631,
-          "dropped": 306,
+          "dials": 6697,
+          "attempts": 1795,
+          "connects": 3575,
+          "dropped": 297,
           "bookings": 245
         },
         "rates": {
-          "connectRate": 0.5362,
-          "answerRate": 0.8946,
-          "dropRate": 0.0452,
-          "bookingRate": 0.0675
+          "connectRate": 0.5338,
+          "answerRate": 0.8952,
+          "dropRate": 0.0443,
+          "bookingRate": 0.0685
         }
       },
       "numbers": [
@@ -5159,14 +5167,14 @@
         {
           "number": "+17705018424",
           "state": "GA",
-          "dials": 188,
+          "dials": 187,
           "attempts": 45,
           "connects": 123,
-          "connectRate": 0.6543,
+          "connectRate": 0.6578,
           "bookings": 7,
           "bookRate": 0.0569,
-          "failed": 12,
-          "failRate": 0.0638,
+          "failed": 11,
+          "failRate": 0.0588,
           "inbound": 24,
           "talkTimeSec": 7969,
           "avgDurationSec": 49.24404761904762,
@@ -5176,10 +5184,10 @@
           "clients": [
             {
               "key": "ACL",
-              "dials": 188,
+              "dials": 187,
               "connects": 123,
               "bookings": 7,
-              "connectRate": 0.6543
+              "connectRate": 0.6578
             }
           ],
           "lastUsed": "2026-12-20T20:57:31.076000+00:00",
@@ -5191,27 +5199,27 @@
         {
           "number": "+18327421677",
           "state": "TX",
-          "dials": 163,
+          "dials": 161,
           "attempts": 38,
-          "connects": 95,
-          "connectRate": 0.5828,
+          "connects": 94,
+          "connectRate": 0.5839,
           "bookings": 4,
-          "bookRate": 0.0421,
+          "bookRate": 0.0426,
           "failed": 8,
-          "failRate": 0.0491,
+          "failRate": 0.0497,
           "inbound": 11,
-          "talkTimeSec": 6092,
-          "avgDurationSec": 44.70629370629371,
+          "talkTimeSec": 6040,
+          "avgDurationSec": 44.65492957746479,
           "setters": 5,
           "clientCount": 3,
           "topClient": "NWH",
           "clients": [
             {
               "key": "NWH",
-              "dials": 160,
-              "connects": 94,
+              "dials": 158,
+              "connects": 93,
               "bookings": 4,
-              "connectRate": 0.5875
+              "connectRate": 0.5886
             },
             {
               "key": "KTY",
@@ -5237,27 +5245,27 @@
         {
           "number": "+15029121293",
           "state": "KY",
-          "dials": 153,
+          "dials": 151,
           "attempts": 36,
-          "connects": 70,
-          "connectRate": 0.4575,
+          "connects": 68,
+          "connectRate": 0.4503,
           "bookings": 4,
-          "bookRate": 0.0571,
+          "bookRate": 0.0588,
           "failed": 14,
-          "failRate": 0.0915,
+          "failRate": 0.0927,
           "inbound": 8,
-          "talkTimeSec": 5447,
-          "avgDurationSec": 43.51851851851852,
+          "talkTimeSec": 5307,
+          "avgDurationSec": 43.1203007518797,
           "setters": 5,
           "clientCount": 1,
           "topClient": "LVL",
           "clients": [
             {
               "key": "LVL",
-              "dials": 151,
-              "connects": 69,
+              "dials": 149,
+              "connects": 67,
               "bookings": 4,
-              "connectRate": 0.457
+              "connectRate": 0.4497
             }
           ],
           "lastUsed": "2026-12-19T15:44:05.314000+00:00",
@@ -5322,27 +5330,27 @@
         {
           "number": "+15169904537",
           "state": "NY",
-          "dials": 138,
+          "dials": 137,
           "attempts": 56,
-          "connects": 90,
-          "connectRate": 0.6522,
+          "connects": 89,
+          "connectRate": 0.6496,
           "bookings": 13,
-          "bookRate": 0.1444,
+          "bookRate": 0.1461,
           "failed": 8,
-          "failRate": 0.058,
+          "failRate": 0.0584,
           "inbound": 9,
-          "talkTimeSec": 17959,
-          "avgDurationSec": 146.86290322580646,
+          "talkTimeSec": 17939,
+          "avgDurationSec": 147.89430894308944,
           "setters": 5,
           "clientCount": 6,
           "topClient": "BHH",
           "clients": [
             {
               "key": "BHH",
-              "dials": 123,
-              "connects": 88,
+              "dials": 122,
+              "connects": 87,
               "bookings": 13,
-              "connectRate": 0.7154
+              "connectRate": 0.7131
             },
             {
               "key": "GXY",
@@ -5472,45 +5480,6 @@
           }
         },
         {
-          "number": "+18483751463",
-          "state": "NJ",
-          "dials": 127,
-          "attempts": 30,
-          "connects": 80,
-          "connectRate": 0.6299,
-          "bookings": 3,
-          "bookRate": 0.0375,
-          "failed": 1,
-          "failRate": 0.0079,
-          "inbound": 13,
-          "talkTimeSec": 6201,
-          "avgDurationSec": 52.91803278688525,
-          "setters": 5,
-          "clientCount": 2,
-          "topClient": "NJB",
-          "clients": [
-            {
-              "key": "NJB",
-              "dials": 126,
-              "connects": 79,
-              "bookings": 3,
-              "connectRate": 0.627
-            },
-            {
-              "key": "ZRG",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-20T22:03:47.422000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+17739856502",
           "state": "IL",
           "dials": 126,
@@ -5557,29 +5526,68 @@
           }
         },
         {
+          "number": "+18483751463",
+          "state": "NJ",
+          "dials": 126,
+          "attempts": 30,
+          "connects": 79,
+          "connectRate": 0.627,
+          "bookings": 3,
+          "bookRate": 0.038,
+          "failed": 1,
+          "failRate": 0.0079,
+          "inbound": 13,
+          "talkTimeSec": 6147,
+          "avgDurationSec": 52.90909090909091,
+          "setters": 5,
+          "clientCount": 2,
+          "topClient": "NJB",
+          "clients": [
+            {
+              "key": "NJB",
+              "dials": 125,
+              "connects": 78,
+              "bookings": 3,
+              "connectRate": 0.624
+            },
+            {
+              "key": "ZRG",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-20T22:03:47.422000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+16024971575",
           "state": "AZ",
-          "dials": 126,
+          "dials": 125,
           "attempts": 25,
-          "connects": 63,
-          "connectRate": 0.5,
+          "connects": 62,
+          "connectRate": 0.496,
           "bookings": 3,
-          "bookRate": 0.0476,
+          "bookRate": 0.0484,
           "failed": 9,
-          "failRate": 0.0714,
+          "failRate": 0.072,
           "inbound": 31,
-          "talkTimeSec": 3298,
-          "avgDurationSec": 32.0,
+          "talkTimeSec": 3275,
+          "avgDurationSec": 32.08108108108108,
           "setters": 5,
           "clientCount": 3,
           "topClient": "SML",
           "clients": [
             {
               "key": "SML",
-              "dials": 119,
-              "connects": 60,
+              "dials": 118,
+              "connects": 59,
               "bookings": 1,
-              "connectRate": 0.5042
+              "connectRate": 0.5
             },
             {
               "key": "SHC",
@@ -5900,52 +5908,6 @@
           }
         },
         {
-          "number": "+15592061341",
-          "state": "CA",
-          "dials": 104,
-          "attempts": 28,
-          "connects": 61,
-          "connectRate": 0.5865,
-          "bookings": 4,
-          "bookRate": 0.0656,
-          "failed": 5,
-          "failRate": 0.0481,
-          "inbound": 6,
-          "talkTimeSec": 3380,
-          "avgDurationSec": 40.35227272727273,
-          "setters": 4,
-          "clientCount": 3,
-          "topClient": "SHS",
-          "clients": [
-            {
-              "key": "SHS",
-              "dials": 101,
-              "connects": 58,
-              "bookings": 3,
-              "connectRate": 0.5743
-            },
-            {
-              "key": "AEI",
-              "dials": 2,
-              "connects": 2,
-              "bookings": 1,
-              "connectRate": 1.0
-            },
-            {
-              "key": "SYH",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-08T18:58:24.494000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+14257286569",
           "state": "WA",
           "dials": 103,
@@ -6007,6 +5969,52 @@
             }
           ],
           "lastUsed": "2026-12-19T20:23:49.585000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+15592061341",
+          "state": "CA",
+          "dials": 103,
+          "attempts": 28,
+          "connects": 60,
+          "connectRate": 0.5825,
+          "bookings": 4,
+          "bookRate": 0.0667,
+          "failed": 5,
+          "failRate": 0.0485,
+          "inbound": 6,
+          "talkTimeSec": 3345,
+          "avgDurationSec": 40.41379310344828,
+          "setters": 4,
+          "clientCount": 3,
+          "topClient": "SHS",
+          "clients": [
+            {
+              "key": "SHS",
+              "dials": 100,
+              "connects": 57,
+              "bookings": 3,
+              "connectRate": 0.57
+            },
+            {
+              "key": "AEI",
+              "dials": 2,
+              "connects": 2,
+              "bookings": 1,
+              "connectRate": 1.0
+            },
+            {
+              "key": "SYH",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-08T18:58:24.494000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -6496,14 +6504,14 @@
         {
           "number": "+12199464386",
           "state": "IN",
-          "dials": 78,
+          "dials": 77,
           "attempts": 18,
           "connects": 33,
-          "connectRate": 0.4231,
+          "connectRate": 0.4286,
           "bookings": 2,
           "bookRate": 0.0606,
-          "failed": 12,
-          "failRate": 0.1538,
+          "failed": 11,
+          "failRate": 0.1429,
           "inbound": 11,
           "talkTimeSec": 2314,
           "avgDurationSec": 42.25423728813559,
@@ -6513,45 +6521,13 @@
           "clients": [
             {
               "key": "NWI",
-              "dials": 72,
+              "dials": 71,
               "connects": 31,
               "bookings": 2,
-              "connectRate": 0.4306
+              "connectRate": 0.4366
             }
           ],
           "lastUsed": "2026-12-21T00:03:07.487000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
-          "number": "+19515015234",
-          "state": "CA",
-          "dials": 78,
-          "attempts": 72,
-          "connects": 60,
-          "connectRate": 0.7692,
-          "bookings": 1,
-          "bookRate": 0.0167,
-          "failed": 8,
-          "failRate": 0.1026,
-          "inbound": 12,
-          "talkTimeSec": 2689,
-          "avgDurationSec": 41.149253731343286,
-          "setters": 2,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 78,
-              "connects": 60,
-              "bookings": 1,
-              "connectRate": 0.7692
-            }
-          ],
-          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -7128,38 +7104,6 @@
           }
         },
         {
-          "number": "+18162969981",
-          "state": "MO",
-          "dials": 44,
-          "attempts": 11,
-          "connects": 23,
-          "connectRate": 0.5227,
-          "bookings": 4,
-          "bookRate": 0.1739,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 10,
-          "talkTimeSec": 3417,
-          "avgDurationSec": 81.47727272727273,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "ASC",
-          "clients": [
-            {
-              "key": "ASC",
-              "dials": 40,
-              "connects": 22,
-              "bookings": 4,
-              "connectRate": 0.55
-            }
-          ],
-          "lastUsed": "2026-12-09T19:20:29.173000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+16084203656",
           "state": "WI",
           "dials": 43,
@@ -7192,32 +7136,32 @@
           }
         },
         {
-          "number": "+15125467176",
-          "state": "TX",
+          "number": "+18162969981",
+          "state": "MO",
           "dials": 43,
-          "attempts": 9,
+          "attempts": 11,
           "connects": 22,
           "connectRate": 0.5116,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.0233,
-          "inbound": 1,
-          "talkTimeSec": 727,
-          "avgDurationSec": 21.05128205128205,
+          "bookings": 4,
+          "bookRate": 0.1818,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 10,
+          "talkTimeSec": 3389,
+          "avgDurationSec": 82.72093023255815,
           "setters": 5,
           "clientCount": 1,
-          "topClient": "DHC",
+          "topClient": "ASC",
           "clients": [
             {
-              "key": "DHC",
-              "dials": 43,
-              "connects": 22,
-              "bookings": 0,
-              "connectRate": 0.5116
+              "key": "ASC",
+              "dials": 39,
+              "connects": 21,
+              "bookings": 4,
+              "connectRate": 0.5385
             }
           ],
-          "lastUsed": "2026-12-04T19:30:28.086000+00:00",
+          "lastUsed": "2026-12-09T19:20:29.173000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -7360,6 +7304,38 @@
             }
           ],
           "lastUsed": "2026-12-20T19:46:01.684000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+15125467176",
+          "state": "TX",
+          "dials": 42,
+          "attempts": 9,
+          "connects": 21,
+          "connectRate": 0.5,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 1,
+          "failRate": 0.0238,
+          "inbound": 1,
+          "talkTimeSec": 655,
+          "avgDurationSec": 19.710526315789473,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "DHC",
+          "clients": [
+            {
+              "key": "DHC",
+              "dials": 42,
+              "connects": 21,
+              "bookings": 0,
+              "connectRate": 0.5
+            }
+          ],
+          "lastUsed": "2026-12-04T19:30:28.086000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -7609,27 +7585,27 @@
         {
           "number": "+19298285059",
           "state": "NY",
-          "dials": 33,
+          "dials": 32,
           "attempts": 12,
-          "connects": 12,
-          "connectRate": 0.3636,
+          "connects": 11,
+          "connectRate": 0.3438,
           "bookings": 2,
-          "bookRate": 0.1667,
+          "bookRate": 0.1818,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 17,
-          "talkTimeSec": 1668,
-          "avgDurationSec": 60.6551724137931,
+          "talkTimeSec": 1645,
+          "avgDurationSec": 62.0,
           "setters": 4,
           "clientCount": 2,
           "topClient": "GXY",
           "clients": [
             {
               "key": "GXY",
-              "dials": 29,
-              "connects": 10,
+              "dials": 28,
+              "connects": 9,
               "bookings": 1,
-              "connectRate": 0.3448
+              "connectRate": 0.3214
             },
             {
               "key": "BHH",
@@ -7648,27 +7624,27 @@
         {
           "number": "+12484793505",
           "state": "MI",
-          "dials": 32,
-          "attempts": 11,
-          "connects": 19,
-          "connectRate": 0.5938,
+          "dials": 31,
+          "attempts": 10,
+          "connects": 18,
+          "connectRate": 0.5806,
           "bookings": 0,
           "bookRate": 0.0,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 2,
-          "talkTimeSec": 963,
-          "avgDurationSec": 32.875,
+          "talkTimeSec": 613,
+          "avgDurationSec": 22.64516129032258,
           "setters": 5,
           "clientCount": 1,
           "topClient": "CCS",
           "clients": [
             {
               "key": "CCS",
-              "dials": 32,
-              "connects": 19,
+              "dials": 31,
+              "connects": 18,
               "bookings": 0,
-              "connectRate": 0.5938
+              "connectRate": 0.5806
             }
           ],
           "lastUsed": "2026-12-11T17:24:22.730000+00:00",
@@ -7712,62 +7688,30 @@
         {
           "number": "+13513008047",
           "state": "MA",
-          "dials": 26,
-          "attempts": 9,
-          "connects": 12,
-          "connectRate": 0.4615,
+          "dials": 25,
+          "attempts": 8,
+          "connects": 11,
+          "connectRate": 0.44,
           "bookings": 0,
           "bookRate": 0.0,
           "failed": 1,
-          "failRate": 0.0385,
+          "failRate": 0.04,
           "inbound": 5,
-          "talkTimeSec": 1295,
-          "avgDurationSec": 55.24,
+          "talkTimeSec": 889,
+          "avgDurationSec": 40.625,
           "setters": 5,
           "clientCount": 1,
           "topClient": "SNH",
           "clients": [
             {
               "key": "SNH",
-              "dials": 26,
-              "connects": 12,
+              "dials": 25,
+              "connects": 11,
               "bookings": 0,
-              "connectRate": 0.4615
+              "connectRate": 0.44
             }
           ],
           "lastUsed": "2026-11-29T23:33:13.906000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
-          "number": "+14243478669",
-          "state": "CA",
-          "dials": 25,
-          "attempts": 11,
-          "connects": 8,
-          "connectRate": 0.32,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 4,
-          "failRate": 0.16,
-          "inbound": 1,
-          "talkTimeSec": 345,
-          "avgDurationSec": 23.38888888888889,
-          "setters": 4,
-          "clientCount": 1,
-          "topClient": "AKR",
-          "clients": [
-            {
-              "key": "AKR",
-              "dials": 25,
-              "connects": 8,
-              "bookings": 0,
-              "connectRate": 0.32
-            }
-          ],
-          "lastUsed": "2026-12-16T03:29:48.140000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -7820,6 +7764,38 @@
           }
         },
         {
+          "number": "+14243478669",
+          "state": "CA",
+          "dials": 24,
+          "attempts": 11,
+          "connects": 8,
+          "connectRate": 0.3333,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 3,
+          "failRate": 0.125,
+          "inbound": 1,
+          "talkTimeSec": 345,
+          "avgDurationSec": 23.38888888888889,
+          "setters": 4,
+          "clientCount": 1,
+          "topClient": "AKR",
+          "clients": [
+            {
+              "key": "AKR",
+              "dials": 24,
+              "connects": 8,
+              "bookings": 0,
+              "connectRate": 0.3333
+            }
+          ],
+          "lastUsed": "2026-12-16T03:29:48.140000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+14693988829",
           "state": "TX",
           "dials": 23,
@@ -7866,29 +7842,61 @@
           }
         },
         {
+          "number": "+19515015234",
+          "state": "CA",
+          "dials": 21,
+          "attempts": 17,
+          "connects": 18,
+          "connectRate": 0.8571,
+          "bookings": 1,
+          "bookRate": 0.0556,
+          "failed": 2,
+          "failRate": 0.0952,
+          "inbound": 8,
+          "talkTimeSec": 1033,
+          "avgDurationSec": 57.388888888888886,
+          "setters": 2,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 21,
+              "connects": 18,
+              "bookings": 1,
+              "connectRate": 0.8571
+            }
+          ],
+          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+14159156144",
           "state": "CA",
-          "dials": 20,
+          "dials": 19,
           "attempts": 9,
-          "connects": 11,
-          "connectRate": 0.55,
+          "connects": 10,
+          "connectRate": 0.5263,
           "bookings": 1,
-          "bookRate": 0.0909,
+          "bookRate": 0.1,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 4,
-          "talkTimeSec": 1170,
-          "avgDurationSec": 71.17647058823529,
-          "setters": 4,
+          "talkTimeSec": 1149,
+          "avgDurationSec": 74.3125,
+          "setters": 3,
           "clientCount": 1,
           "topClient": "CBS",
           "clients": [
             {
               "key": "CBS",
-              "dials": 19,
-              "connects": 11,
+              "dials": 18,
+              "connects": 10,
               "bookings": 1,
-              "connectRate": 0.5789
+              "connectRate": 0.5556
             }
           ],
           "lastUsed": "2026-12-16T00:51:07.196000+00:00",
@@ -7932,27 +7940,27 @@
         {
           "number": "+13465214705",
           "state": "TX",
-          "dials": 18,
+          "dials": 17,
           "attempts": 6,
-          "connects": 9,
-          "connectRate": 0.5,
+          "connects": 8,
+          "connectRate": 0.4706,
           "bookings": 2,
-          "bookRate": 0.2222,
+          "bookRate": 0.25,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 4,
-          "talkTimeSec": 765,
-          "avgDurationSec": 52.93333333333333,
+          "talkTimeSec": 713,
+          "avgDurationSec": 53.0,
           "setters": 4,
           "clientCount": 1,
           "topClient": "KTY",
           "clients": [
             {
               "key": "KTY",
-              "dials": 18,
-              "connects": 9,
+              "dials": 17,
+              "connects": 8,
               "bookings": 2,
-              "connectRate": 0.5
+              "connectRate": 0.4706
             }
           ],
           "lastUsed": "2026-12-03T18:30:47.061000+00:00",
@@ -9823,15 +9831,15 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 3631,
+          "leadsAtRisk": 3575,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "420 leads unworked past the SLA",
+          "headline": "436 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 420,
+          "leadsAtRisk": 436,
           "rank": 2
         },
         {
@@ -9854,14 +9862,14 @@
       "prevDateRange": "22 Oct 2026 to 21 Nov 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 1606,
+          "cur": 1622,
           "prev": 1497,
-          "pct": 0.0728
+          "pct": 0.0835
         },
         "introsBookedToday": {
           "cur": 16,
@@ -9869,24 +9877,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 420,
+          "cur": 436,
           "prev": 475,
-          "pct": -0.1158
+          "pct": -0.0821
         },
         "unworkedPastSla": {
-          "cur": 420,
+          "cur": 436,
           "prev": 475,
-          "pct": -0.1158
+          "pct": -0.0821
         },
         "speedToLeadMedianMin": {
-          "cur": 695.5,
-          "prev": 664.0,
-          "pct": 0.0474
+          "cur": 695.0,
+          "prev": 669.5,
+          "pct": 0.0381
         },
         "dayOneCoverage": {
-          "cur": 0.703,
+          "cur": 0.6961,
           "prev": 0.6526,
-          "pct": 0.0772
+          "pct": 0.0667
         },
         "formCompliance": {
           "cur": 0.0,
@@ -9899,19 +9907,19 @@
           "pct": 0.0
         },
         "dialsLogged": {
-          "cur": 6772,
-          "prev": 1637,
-          "pct": 3.1368
+          "cur": 6697,
+          "prev": 1653,
+          "pct": 3.0514
         },
         "attemptsDialed": {
-          "cur": 1852,
-          "prev": 272,
-          "pct": 5.8088
+          "cur": 1795,
+          "prev": 277,
+          "pct": 5.4801
         },
         "connectsInRange": {
-          "cur": 3631,
-          "prev": 866,
-          "pct": 3.1928
+          "cur": 3575,
+          "prev": 879,
+          "pct": 3.0671
         },
         "bookings": {
           "cur": 245,
@@ -9919,19 +9927,19 @@
           "pct": 0.3764
         },
         "leadToConnectPct": {
-          "cur": 0.5362,
-          "prev": 0.529,
-          "pct": 0.0136
+          "cur": 0.5338,
+          "prev": 0.5318,
+          "pct": 0.0038
         },
         "droppedCalls": {
-          "cur": 306,
-          "prev": 118,
-          "pct": 1.5932
+          "cur": 297,
+          "prev": 121,
+          "pct": 1.4545
         },
         "talkTimeSec": {
-          "cur": 335607,
-          "prev": 56137,
-          "pct": 4.9784
+          "cur": 332607,
+          "prev": 56646,
+          "pct": 4.8717
         },
         "avgDialDurationSec": {
           "cur": 55,
@@ -9939,9 +9947,9 @@
           "pct": 0.375
         },
         "avgConnectDurationSec": {
-          "cur": 88,
+          "cur": 89,
           "prev": 61,
-          "pct": 0.4426
+          "pct": 0.459
         }
       }
     },
@@ -9949,14 +9957,14 @@
       "dateRange": "01 Dec 2026 to 21 Dec 2026",
       "windowDays": 20,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 1051,
+        "leadsToday": 2,
+        "leadsInRange": 1067,
         "introsBookedToday": 16,
         "introsBookedInRange": 173,
-        "unworkedNow": 273,
-        "unworkedPastSla": 273,
+        "unworkedNow": 289,
+        "unworkedPastSla": 289,
         "speedToLeadMedianMin": 688.0,
-        "dayOneCoverage": 0.7165,
+        "dayOneCoverage": 0.7057,
         "formCompliance": 0.0,
         "dialsLogged": 4599,
         "attemptsDialed": 1338,
@@ -9971,10 +9979,10 @@
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -10449,8 +10457,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           48,
@@ -14990,10 +14998,10 @@
         },
         {
           "severity": "alert",
-          "headline": "273 leads unworked past the SLA",
+          "headline": "289 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 273,
+          "leadsAtRisk": 289,
           "rank": 2
         },
         {
@@ -15016,14 +15024,14 @@
       "prevDateRange": "01 Nov 2026 to 21 Nov 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 1051,
+          "cur": 1067,
           "prev": 1043,
-          "pct": 0.0077
+          "pct": 0.023
         },
         "introsBookedToday": {
           "cur": 16,
@@ -15031,24 +15039,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 273,
+          "cur": 289,
           "prev": 280,
-          "pct": -0.025
+          "pct": 0.0321
         },
         "unworkedPastSla": {
-          "cur": 273,
+          "cur": 289,
           "prev": 280,
-          "pct": -0.025
+          "pct": 0.0321
         },
         "speedToLeadMedianMin": {
           "cur": 688.0,
-          "prev": 669.5,
-          "pct": 0.0276
+          "prev": 678.0,
+          "pct": 0.0147
         },
         "dayOneCoverage": {
-          "cur": 0.7165,
+          "cur": 0.7057,
           "prev": 0.6999,
-          "pct": 0.0237
+          "pct": 0.0083
         },
         "formCompliance": {
           "cur": 0.0,
@@ -15062,18 +15070,18 @@
         },
         "dialsLogged": {
           "cur": 4599,
-          "prev": 1334,
-          "pct": 2.4475
+          "prev": 1352,
+          "pct": 2.4016
         },
         "attemptsDialed": {
           "cur": 1338,
-          "prev": 232,
-          "pct": 4.7672
+          "prev": 237,
+          "pct": 4.6456
         },
         "connectsInRange": {
           "cur": 2516,
-          "prev": 707,
-          "pct": 2.5587
+          "prev": 721,
+          "pct": 2.4896
         },
         "bookings": {
           "cur": 173,
@@ -15082,18 +15090,18 @@
         },
         "leadToConnectPct": {
           "cur": 0.5471,
-          "prev": 0.53,
-          "pct": 0.0323
+          "prev": 0.5333,
+          "pct": 0.0259
         },
         "droppedCalls": {
           "cur": 197,
-          "prev": 93,
-          "pct": 1.1183
+          "prev": 96,
+          "pct": 1.0521
         },
         "talkTimeSec": {
           "cur": 229861,
-          "prev": 41364,
-          "pct": 4.557
+          "prev": 41930,
+          "pct": 4.482
         },
         "avgDialDurationSec": {
           "cur": 56,
@@ -15111,32 +15119,32 @@
       "dateRange": "01 Oct 2026 to 21 Dec 2026",
       "windowDays": 81,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 4173,
+        "leadsToday": 2,
+        "leadsInRange": 4189,
         "introsBookedToday": 16,
         "introsBookedInRange": 602,
-        "unworkedNow": 1120,
-        "unworkedPastSla": 1120,
+        "unworkedNow": 1136,
+        "unworkedPastSla": 1136,
         "speedToLeadMedianMin": 687.0,
-        "dayOneCoverage": 0.7007,
+        "dayOneCoverage": 0.698,
         "formCompliance": 0.0,
-        "dialsLogged": 8740,
-        "attemptsDialed": 1891,
-        "connectsInRange": 4662,
+        "dialsLogged": 8683,
+        "attemptsDialed": 1835,
+        "connectsInRange": 4620,
         "bookings": 602,
-        "leadToConnectPct": 0.5334,
-        "droppedCalls": 434,
-        "talkTimeSec": 403475,
+        "leadToConnectPct": 0.5321,
+        "droppedCalls": 428,
+        "talkTimeSec": 401041,
         "avgDialDurationSec": 52,
-        "avgConnectDurationSec": 82,
-        "completedCalls": 7762,
+        "avgConnectDurationSec": 83,
+        "completedCalls": 7713,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -15268,7 +15276,7 @@
           "speedToLeadMedianMin": 0.0,
           "lags": {
             "leadToFirstAttempt": 0.0,
-            "leadToConnect": 120.0,
+            "leadToConnect": 156.0,
             "connectToBooked": 24.0,
             "bookedToHeld": null
           }
@@ -15893,8 +15901,8 @@
           "name": "Mary Lim",
           "userId": "bYLYdQbnXPT1Y1y2NtlE",
           "named": true,
-          "dials": 1793,
-          "connects": 1288
+          "dials": 1736,
+          "connects": 1246
         }
       ],
       "timeseries": {
@@ -15959,8 +15967,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           46,
@@ -16189,17 +16197,17 @@
           1
         ],
         "totals": {
-          "dials": 8740,
-          "attempts": 1891,
-          "connects": 4662,
-          "dropped": 434,
+          "dials": 8683,
+          "attempts": 1835,
+          "connects": 4620,
+          "dropped": 428,
           "bookings": 602
         },
         "rates": {
-          "connectRate": 0.5334,
-          "answerRate": 0.8881,
-          "dropRate": 0.0497,
-          "bookingRate": 0.1291
+          "connectRate": 0.5321,
+          "answerRate": 0.8883,
+          "dropRate": 0.0493,
+          "bookingRate": 0.1303
         }
       },
       "numbers": [
@@ -17650,66 +17658,6 @@
           }
         },
         {
-          "number": "+17727580482",
-          "state": "FL",
-          "dials": 103,
-          "attempts": 34,
-          "connects": 55,
-          "connectRate": 0.534,
-          "bookings": 6,
-          "bookRate": 0.1091,
-          "failed": 10,
-          "failRate": 0.0971,
-          "inbound": 19,
-          "talkTimeSec": 7314,
-          "avgDurationSec": 87.01162790697674,
-          "setters": 5,
-          "clientCount": 5,
-          "topClient": "AMN",
-          "clients": [
-            {
-              "key": "AMN",
-              "dials": 93,
-              "connects": 52,
-              "bookings": 6,
-              "connectRate": 0.5591
-            },
-            {
-              "key": "ZZZ",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WPB",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            },
-            {
-              "key": "FTV",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "PHC",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+14257286569",
           "state": "WA",
           "dials": 103,
@@ -17771,6 +17719,66 @@
             }
           ],
           "lastUsed": "2026-12-19T20:23:49.585000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+17727580482",
+          "state": "FL",
+          "dials": 103,
+          "attempts": 34,
+          "connects": 55,
+          "connectRate": 0.534,
+          "bookings": 6,
+          "bookRate": 0.1091,
+          "failed": 10,
+          "failRate": 0.0971,
+          "inbound": 19,
+          "talkTimeSec": 7314,
+          "avgDurationSec": 87.01162790697674,
+          "setters": 5,
+          "clientCount": 5,
+          "topClient": "AMN",
+          "clients": [
+            {
+              "key": "AMN",
+              "dials": 93,
+              "connects": 52,
+              "bookings": 6,
+              "connectRate": 0.5591
+            },
+            {
+              "key": "ZZZ",
+              "dials": 2,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "WPB",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            },
+            {
+              "key": "FTV",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "PHC",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -17962,38 +17970,6 @@
             }
           ],
           "lastUsed": "2026-12-11T17:50:30.221000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
-          "number": "+19515015234",
-          "state": "CA",
-          "dials": 90,
-          "attempts": 72,
-          "connects": 72,
-          "connectRate": 0.8,
-          "bookings": 1,
-          "bookRate": 0.0139,
-          "failed": 8,
-          "failRate": 0.0889,
-          "inbound": 13,
-          "talkTimeSec": 3339,
-          "avgDurationSec": 43.12658227848101,
-          "setters": 3,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 90,
-              "connects": 72,
-              "bookings": 1,
-              "connectRate": 0.8
-            }
-          ],
-          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -18567,38 +18543,6 @@
           }
         },
         {
-          "number": "+12484793505",
-          "state": "MI",
-          "dials": 61,
-          "attempts": 11,
-          "connects": 37,
-          "connectRate": 0.6066,
-          "bookings": 1,
-          "bookRate": 0.027,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 3,
-          "talkTimeSec": 1742,
-          "avgDurationSec": 31.081967213114755,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "CCS",
-          "clients": [
-            {
-              "key": "CCS",
-              "dials": 61,
-              "connects": 37,
-              "bookings": 1,
-              "connectRate": 0.6066
-            }
-          ],
-          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+18162969981",
           "state": "MO",
           "dials": 61,
@@ -18699,6 +18643,38 @@
             }
           ],
           "lastUsed": "2026-12-20T21:08:00.048000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+12484793505",
+          "state": "MI",
+          "dials": 60,
+          "attempts": 10,
+          "connects": 36,
+          "connectRate": 0.6,
+          "bookings": 1,
+          "bookRate": 0.0278,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 1392,
+          "avgDurationSec": 25.766666666666666,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "CCS",
+          "clients": [
+            {
+              "key": "CCS",
+              "dials": 60,
+              "connects": 36,
+              "bookings": 1,
+              "connectRate": 0.6
+            }
+          ],
+          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -19202,6 +19178,38 @@
           }
         },
         {
+          "number": "+19515015234",
+          "state": "CA",
+          "dials": 35,
+          "attempts": 18,
+          "connects": 32,
+          "connectRate": 0.9143,
+          "bookings": 1,
+          "bookRate": 0.0312,
+          "failed": 2,
+          "failRate": 0.0571,
+          "inbound": 9,
+          "talkTimeSec": 1729,
+          "avgDurationSec": 54.03125,
+          "setters": 3,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 35,
+              "connects": 32,
+              "bookings": 1,
+              "connectRate": 0.9143
+            }
+          ],
+          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+13526481324",
           "state": "FL",
           "dials": 31,
@@ -19241,38 +19249,6 @@
           }
         },
         {
-          "number": "+13513008047",
-          "state": "MA",
-          "dials": 30,
-          "attempts": 9,
-          "connects": 15,
-          "connectRate": 0.5,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.0333,
-          "inbound": 5,
-          "talkTimeSec": 1376,
-          "avgDurationSec": 50.48275862068966,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "SNH",
-          "clients": [
-            {
-              "key": "SNH",
-              "dials": 30,
-              "connects": 15,
-              "bookings": 0,
-              "connectRate": 0.5
-            }
-          ],
-          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+16283486659",
           "state": "CA",
           "dials": 29,
@@ -19299,6 +19275,38 @@
             }
           ],
           "lastUsed": "2026-12-17T19:21:05.627000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+13513008047",
+          "state": "MA",
+          "dials": 29,
+          "attempts": 8,
+          "connects": 14,
+          "connectRate": 0.4828,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 1,
+          "failRate": 0.0345,
+          "inbound": 5,
+          "talkTimeSec": 970,
+          "avgDurationSec": 37.785714285714285,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "SNH",
+          "clients": [
+            {
+              "key": "SNH",
+              "dials": 29,
+              "connects": 14,
+              "bookings": 0,
+              "connectRate": 0.4828
+            }
+          ],
+          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -21388,15 +21396,15 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 4662,
+          "leadsAtRisk": 4620,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1120 leads unworked past the SLA",
+          "headline": "1136 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1120,
+          "leadsAtRisk": 1136,
           "rank": 2
         },
         {
@@ -21419,14 +21427,14 @@
       "prevDateRange": "01 Jul 2026 to 20 Sep 2026",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 4173,
+          "cur": 4189,
           "prev": 2550,
-          "pct": 0.6365
+          "pct": 0.6427
         },
         "introsBookedToday": {
           "cur": 16,
@@ -21434,24 +21442,24 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 1120,
+          "cur": 1136,
           "prev": 237,
-          "pct": 3.7257
+          "pct": 3.7932
         },
         "unworkedPastSla": {
-          "cur": 1120,
+          "cur": 1136,
           "prev": 237,
-          "pct": 3.7257
+          "pct": 3.7932
         },
         "speedToLeadMedianMin": {
           "cur": 687.0,
-          "prev": 615.0,
-          "pct": 0.1171
+          "prev": 406.0,
+          "pct": 0.6921
         },
         "dayOneCoverage": {
-          "cur": 0.7007,
+          "cur": 0.698,
           "prev": 0.8725,
-          "pct": -0.1969
+          "pct": -0.2
         },
         "formCompliance": {
           "cur": 0.0,
@@ -21464,19 +21472,19 @@
           "pct": 0.0
         },
         "dialsLogged": {
-          "cur": 8740,
-          "prev": 933,
-          "pct": 8.3676
+          "cur": 8683,
+          "prev": 388,
+          "pct": 21.3789
         },
         "attemptsDialed": {
-          "cur": 1891,
-          "prev": 121,
-          "pct": 14.6281
+          "cur": 1835,
+          "prev": 72,
+          "pct": 24.4861
         },
         "connectsInRange": {
-          "cur": 4662,
-          "prev": 281,
-          "pct": 15.5907
+          "cur": 4620,
+          "prev": 140,
+          "pct": 32.0
         },
         "bookings": {
           "cur": 602,
@@ -21484,29 +21492,29 @@
           "pct": -0.1557
         },
         "leadToConnectPct": {
-          "cur": 0.5334,
-          "prev": 0.3012,
-          "pct": 0.7709
+          "cur": 0.5321,
+          "prev": 0.3608,
+          "pct": 0.4748
         },
         "droppedCalls": {
-          "cur": 434,
-          "prev": 144,
-          "pct": 2.0139
+          "cur": 428,
+          "prev": 18,
+          "pct": 22.7778
         },
         "talkTimeSec": {
-          "cur": 403475,
-          "prev": 26274,
-          "pct": 14.3564
+          "cur": 401041,
+          "prev": 17843,
+          "pct": 21.4761
         },
         "avgDialDurationSec": {
           "cur": 52,
-          "prev": 45,
-          "pct": 0.1556
+          "prev": 62,
+          "pct": -0.1613
         },
         "avgConnectDurationSec": {
-          "cur": 82,
-          "prev": 86,
-          "pct": -0.0465
+          "cur": 83,
+          "prev": 121,
+          "pct": -0.314
         }
       }
     },
@@ -21514,32 +21522,32 @@
       "dateRange": "01 Jan 2026 to 21 Dec 2026",
       "windowDays": 354,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 7178,
+        "leadsToday": 2,
+        "leadsInRange": 7194,
         "introsBookedToday": 16,
         "introsBookedInRange": 1452,
-        "unworkedNow": 1401,
-        "unworkedPastSla": 1401,
-        "speedToLeadMedianMin": 686.0,
-        "dayOneCoverage": 0.7735,
+        "unworkedNow": 1417,
+        "unworkedPastSla": 1417,
+        "speedToLeadMedianMin": 685.0,
+        "dayOneCoverage": 0.7718,
         "formCompliance": 0.0,
-        "dialsLogged": 9895,
-        "attemptsDialed": 1924,
-        "connectsInRange": 5033,
+        "dialsLogged": 9252,
+        "attemptsDialed": 1868,
+        "connectsInRange": 4841,
         "bookings": 1452,
-        "leadToConnectPct": 0.5086,
-        "droppedCalls": 590,
-        "talkTimeSec": 434837,
-        "avgDialDurationSec": 51,
-        "avgConnectDurationSec": 82,
-        "completedCalls": 8689,
+        "leadToConnectPct": 0.5232,
+        "droppedCalls": 456,
+        "talkTimeSec": 423632,
+        "avgDialDurationSec": 52,
+        "avgConnectDurationSec": 83,
+        "completedCalls": 8227,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -21551,17 +21559,17 @@
           "active": true,
           "leads": 281,
           "worked": 281,
-          "contacted": 177,
+          "contacted": 175,
           "booked": 88,
           "shows": 0,
           "workedPct": 1.0,
-          "connectRate": 0.6299,
-          "bookRate": 0.4972,
+          "connectRate": 0.6228,
+          "bookRate": 0.5029,
           "showRate": 0.0,
           "speedToLeadMedianMin": 0.0,
           "lags": {
             "leadToFirstAttempt": 0.0,
-            "leadToConnect": 120.0,
+            "leadToConnect": 156.0,
             "connectToBooked": 24.0,
             "bookedToHeld": null
           }
@@ -22386,17 +22394,17 @@
           "name": "Sarah",
           "sidUserId": "ZyhQdAjohLeWSM9i0d3T",
           "role": null,
-          "assigned": 395,
-          "attempts": 2842,
-          "dials": 2842,
-          "connects": 1816,
-          "connectRate": 0.639,
-          "talkTimeSec": 110723,
+          "assigned": 387,
+          "attempts": 2627,
+          "dials": 2627,
+          "connects": 1755,
+          "connectRate": 0.6681,
+          "talkTimeSec": 108788,
           "booked": 428,
-          "bookRate": 0.2357,
+          "bookRate": 0.2439,
           "shows": null,
           "showRate": null,
-          "speedToLeadMedianMin": 547.0,
+          "speedToLeadMedianMin": 551.0,
           "formsSubmitted": null,
           "formCompliance": 0.0,
           "dayOneCoverage": null,
@@ -22410,11 +22418,11 @@
           "sidUserId": "QCFNWQLCH2ihwmiNVpxi",
           "role": null,
           "assigned": 153,
-          "attempts": 320,
-          "dials": 320,
+          "attempts": 318,
+          "dials": 318,
           "connects": 234,
-          "connectRate": 0.7312,
-          "talkTimeSec": 23710,
+          "connectRate": 0.7358,
+          "talkTimeSec": 23691,
           "booked": 98,
           "bookRate": 0.4188,
           "shows": null,
@@ -22480,43 +22488,43 @@
           "name": "Emma A",
           "userId": "pzeMaTtiI7vnhomwOwYW",
           "named": true,
-          "dials": 2540,
-          "connects": 927
-        },
-        {
-          "name": "Mary Lim",
-          "userId": "bYLYdQbnXPT1Y1y2NtlE",
-          "named": true,
-          "dials": 2129,
-          "connects": 1390
+          "dials": 2441,
+          "connects": 897
         },
         {
           "name": "Maya Ahmed",
           "userId": "JWCZpIdcMd6aAHzW6laO",
           "named": true,
-          "dials": 1954,
-          "connects": 624
+          "dials": 1923,
+          "connects": 617
+        },
+        {
+          "name": "Mary Lim",
+          "userId": "bYLYdQbnXPT1Y1y2NtlE",
+          "named": true,
+          "dials": 1864,
+          "connects": 1302
         },
         {
           "name": "Hazel Salvador",
           "userId": "bp7DRIU4662R75YdBqtk",
           "named": true,
-          "dials": 35,
-          "connects": 12
+          "dials": 19,
+          "connects": 9
         },
         {
           "name": "Unknown user (HNYZbz\u2026)",
           "userId": "HNYZbzBXUZ6aAMewDmH3",
           "named": false,
-          "dials": 24,
-          "connects": 12
+          "dials": 17,
+          "connects": 10
         },
         {
           "name": "Unknown user (nWmmFY\u2026)",
           "userId": "nWmmFYyRiOKEDbuCbO4B",
           "named": false,
-          "dials": 24,
-          "connects": 7
+          "dials": 16,
+          "connects": 6
         },
         {
           "name": "May Paula",
@@ -22595,8 +22603,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           46,
@@ -22825,17 +22833,17 @@
           1
         ],
         "totals": {
-          "dials": 9895,
-          "attempts": 1924,
-          "connects": 5033,
-          "dropped": 590,
+          "dials": 9252,
+          "attempts": 1868,
+          "connects": 4841,
+          "dropped": 456,
           "bookings": 1452
         },
         "rates": {
-          "connectRate": 0.5086,
-          "answerRate": 0.8781,
-          "dropRate": 0.0596,
-          "bookingRate": 0.2885
+          "connectRate": 0.5232,
+          "answerRate": 0.8892,
+          "dropRate": 0.0493,
+          "bookingRate": 0.2999
         }
       },
       "numbers": [
@@ -22912,38 +22920,6 @@
             }
           ],
           "lastUsed": "2026-12-21T00:02:23.845000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
-          "number": "+19515015234",
-          "state": "CA",
-          "dials": 492,
-          "attempts": 72,
-          "connects": 188,
-          "connectRate": 0.3821,
-          "bookings": 1,
-          "bookRate": 0.0053,
-          "failed": 90,
-          "failRate": 0.1829,
-          "inbound": 52,
-          "talkTimeSec": 8203,
-          "avgDurationSec": 29.006410256410255,
-          "setters": 8,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 492,
-              "connects": 188,
-              "bookings": 1,
-              "connectRate": 0.3821
-            }
-          ],
-          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -23805,38 +23781,6 @@
           }
         },
         {
-          "number": "+18325832084",
-          "state": "TX",
-          "dials": 146,
-          "attempts": 34,
-          "connects": 38,
-          "connectRate": 0.2603,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 21,
-          "failRate": 0.1438,
-          "inbound": 5,
-          "talkTimeSec": 2754,
-          "avgDurationSec": 34.30434782608695,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 146,
-              "connects": 38,
-              "bookings": 0,
-              "connectRate": 0.2603
-            }
-          ],
-          "lastUsed": "2026-12-02T23:35:44.846000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+19419467336",
           "state": "FL",
           "dials": 144,
@@ -23993,59 +23937,6 @@
           }
         },
         {
-          "number": "+12135296780",
-          "state": "CA",
-          "dials": 128,
-          "attempts": 30,
-          "connects": 50,
-          "connectRate": 0.3906,
-          "bookings": 2,
-          "bookRate": 0.04,
-          "failed": 24,
-          "failRate": 0.1875,
-          "inbound": 10,
-          "talkTimeSec": 2587,
-          "avgDurationSec": 37.16438356164384,
-          "setters": 6,
-          "clientCount": 4,
-          "topClient": "HHA",
-          "clients": [
-            {
-              "key": "HHA",
-              "dials": 90,
-              "connects": 44,
-              "bookings": 2,
-              "connectRate": 0.4889
-            },
-            {
-              "key": "RHC",
-              "dials": 29,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.0345
-            },
-            {
-              "key": "WCC",
-              "dials": 2,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.5
-            },
-            {
-              "key": "APV",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-19T22:16:43.393000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+17739856502",
           "state": "IL",
           "dials": 126,
@@ -24094,19 +23985,19 @@
         {
           "number": "+19298285059",
           "state": "NY",
-          "dials": 124,
-          "attempts": 24,
-          "connects": 53,
-          "connectRate": 0.4274,
+          "dials": 123,
+          "attempts": 23,
+          "connects": 52,
+          "connectRate": 0.4228,
           "bookings": 3,
-          "bookRate": 0.0566,
+          "bookRate": 0.0577,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 36,
-          "talkTimeSec": 6072,
-          "avgDurationSec": 58.0,
+          "talkTimeSec": 6048,
+          "avgDurationSec": 58.30909090909091,
           "setters": 7,
-          "clientCount": 3,
+          "clientCount": 2,
           "topClient": "GXY",
           "clients": [
             {
@@ -24122,13 +24013,6 @@
               "connects": 5,
               "bookings": 1,
               "connectRate": 0.5556
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
             }
           ],
           "lastUsed": "2026-12-12T17:45:29.445000+00:00",
@@ -24463,66 +24347,6 @@
           }
         },
         {
-          "number": "+17727580482",
-          "state": "FL",
-          "dials": 103,
-          "attempts": 34,
-          "connects": 55,
-          "connectRate": 0.534,
-          "bookings": 6,
-          "bookRate": 0.1091,
-          "failed": 10,
-          "failRate": 0.0971,
-          "inbound": 19,
-          "talkTimeSec": 7314,
-          "avgDurationSec": 87.01162790697674,
-          "setters": 5,
-          "clientCount": 5,
-          "topClient": "AMN",
-          "clients": [
-            {
-              "key": "AMN",
-              "dials": 93,
-              "connects": 52,
-              "bookings": 6,
-              "connectRate": 0.5591
-            },
-            {
-              "key": "ZZZ",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WPB",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            },
-            {
-              "key": "FTV",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "PHC",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+14257286569",
           "state": "WA",
           "dials": 103,
@@ -24590,6 +24414,66 @@
           }
         },
         {
+          "number": "+17727580482",
+          "state": "FL",
+          "dials": 103,
+          "attempts": 34,
+          "connects": 55,
+          "connectRate": 0.534,
+          "bookings": 6,
+          "bookRate": 0.1091,
+          "failed": 10,
+          "failRate": 0.0971,
+          "inbound": 19,
+          "talkTimeSec": 7314,
+          "avgDurationSec": 87.01162790697674,
+          "setters": 5,
+          "clientCount": 5,
+          "topClient": "AMN",
+          "clients": [
+            {
+              "key": "AMN",
+              "dials": 93,
+              "connects": 52,
+              "bookings": 6,
+              "connectRate": 0.5591
+            },
+            {
+              "key": "ZZZ",
+              "dials": 2,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "WPB",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            },
+            {
+              "key": "FTV",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "PHC",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+12287071680",
           "state": "MS",
           "dials": 100,
@@ -24644,6 +24528,52 @@
             }
           ],
           "lastUsed": "2026-12-19T19:06:56.466000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+12135296780",
+          "state": "CA",
+          "dials": 99,
+          "attempts": 19,
+          "connects": 49,
+          "connectRate": 0.4949,
+          "bookings": 2,
+          "bookRate": 0.0408,
+          "failed": 14,
+          "failRate": 0.1414,
+          "inbound": 10,
+          "talkTimeSec": 2510,
+          "avgDurationSec": 38.865671641791046,
+          "setters": 6,
+          "clientCount": 3,
+          "topClient": "HHA",
+          "clients": [
+            {
+              "key": "HHA",
+              "dials": 90,
+              "connects": 44,
+              "bookings": 2,
+              "connectRate": 0.4889
+            },
+            {
+              "key": "WCC",
+              "dials": 2,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.5
+            },
+            {
+              "key": "APV",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-19T22:16:43.393000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -24990,45 +24920,6 @@
           }
         },
         {
-          "number": "+14159156144",
-          "state": "CA",
-          "dials": 78,
-          "attempts": 10,
-          "connects": 48,
-          "connectRate": 0.6154,
-          "bookings": 1,
-          "bookRate": 0.0208,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 9,
-          "talkTimeSec": 3020,
-          "avgDurationSec": 42.78378378378378,
-          "setters": 5,
-          "clientCount": 2,
-          "topClient": "CBS",
-          "clients": [
-            {
-              "key": "CBS",
-              "dials": 75,
-              "connects": 48,
-              "bookings": 1,
-              "connectRate": 0.64
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-16T00:51:07.196000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+15125467176",
           "state": "TX",
           "dials": 78,
@@ -25087,6 +24978,38 @@
             }
           ],
           "lastUsed": "2026-12-20T23:45:59.801000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+14159156144",
+          "state": "CA",
+          "dials": 77,
+          "attempts": 9,
+          "connects": 48,
+          "connectRate": 0.6234,
+          "bookings": 1,
+          "bookRate": 0.0208,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 9,
+          "talkTimeSec": 3020,
+          "avgDurationSec": 42.78378378378378,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "CBS",
+          "clients": [
+            {
+              "key": "CBS",
+              "dials": 75,
+              "connects": 48,
+              "bookings": 1,
+              "connectRate": 0.64
+            }
+          ],
+          "lastUsed": "2026-12-16T00:51:07.196000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -25344,38 +25267,6 @@
           }
         },
         {
-          "number": "+12484793505",
-          "state": "MI",
-          "dials": 61,
-          "attempts": 11,
-          "connects": 37,
-          "connectRate": 0.6066,
-          "bookings": 1,
-          "bookRate": 0.027,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 3,
-          "talkTimeSec": 1742,
-          "avgDurationSec": 31.081967213114755,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "CCS",
-          "clients": [
-            {
-              "key": "CCS",
-              "dials": 61,
-              "connects": 37,
-              "bookings": 1,
-              "connectRate": 0.6066
-            }
-          ],
-          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+18162969981",
           "state": "MO",
           "dials": 61,
@@ -25402,6 +25293,38 @@
             }
           ],
           "lastUsed": "2026-12-09T19:20:29.173000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+12484793505",
+          "state": "MI",
+          "dials": 60,
+          "attempts": 10,
+          "connects": 36,
+          "connectRate": 0.6,
+          "bookings": 1,
+          "bookRate": 0.0278,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 1392,
+          "avgDurationSec": 25.766666666666666,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "CCS",
+          "clients": [
+            {
+              "key": "CCS",
+              "dials": 60,
+              "connects": 36,
+              "bookings": 1,
+              "connectRate": 0.6
+            }
+          ],
+          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -25880,6 +25803,38 @@
           }
         },
         {
+          "number": "+19515015234",
+          "state": "CA",
+          "dials": 48,
+          "attempts": 18,
+          "connects": 37,
+          "connectRate": 0.7708,
+          "bookings": 1,
+          "bookRate": 0.027,
+          "failed": 2,
+          "failRate": 0.0417,
+          "inbound": 38,
+          "talkTimeSec": 1837,
+          "avgDurationSec": 42.63636363636363,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 48,
+              "connects": 37,
+              "bookings": 1,
+              "connectRate": 0.7708
+            }
+          ],
+          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+13213524912",
           "state": "FL",
           "dials": 42,
@@ -25983,38 +25938,6 @@
           }
         },
         {
-          "number": "+13513008047",
-          "state": "MA",
-          "dials": 30,
-          "attempts": 9,
-          "connects": 15,
-          "connectRate": 0.5,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.0333,
-          "inbound": 5,
-          "talkTimeSec": 1376,
-          "avgDurationSec": 50.48275862068966,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "SNH",
-          "clients": [
-            {
-              "key": "SNH",
-              "dials": 30,
-              "connects": 15,
-              "bookings": 0,
-              "connectRate": 0.5
-            }
-          ],
-          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+16283486659",
           "state": "CA",
           "dials": 29,
@@ -26041,6 +25964,38 @@
             }
           ],
           "lastUsed": "2026-12-17T19:21:05.627000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+13513008047",
+          "state": "MA",
+          "dials": 29,
+          "attempts": 8,
+          "connects": 14,
+          "connectRate": 0.4828,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 1,
+          "failRate": 0.0345,
+          "inbound": 5,
+          "talkTimeSec": 970,
+          "avgDurationSec": 37.785714285714285,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "SNH",
+          "clients": [
+            {
+              "key": "SNH",
+              "dials": 29,
+              "connects": 14,
+              "bookings": 0,
+              "connectRate": 0.4828
+            }
+          ],
+          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -26173,10 +26128,10 @@
         {
           "number": "+16267142414",
           "state": "CA",
-          "dials": 22,
-          "attempts": 5,
+          "dials": 21,
+          "attempts": 4,
           "connects": 2,
-          "connectRate": 0.0909,
+          "connectRate": 0.0952,
           "bookings": 0,
           "bookRate": 0.0,
           "failed": 0,
@@ -26185,7 +26140,7 @@
           "talkTimeSec": 66,
           "avgDurationSec": 10.833333333333334,
           "setters": 7,
-          "clientCount": 4,
+          "clientCount": 3,
           "topClient": "PCA",
           "clients": [
             {
@@ -26205,13 +26160,6 @@
             {
               "key": "HHA",
               "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
               "connects": 0,
               "bookings": 0,
               "connectRate": 0.0
@@ -26373,59 +26321,6 @@
           }
         },
         {
-          "number": "+13053767715",
-          "state": "FL",
-          "dials": 19,
-          "attempts": 5,
-          "connects": 7,
-          "connectRate": 0.3684,
-          "bookings": 1,
-          "bookRate": 0.1429,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 7,
-          "talkTimeSec": 750,
-          "avgDurationSec": 53.46666666666667,
-          "setters": 4,
-          "clientCount": 4,
-          "topClient": "PHC",
-          "clients": [
-            {
-              "key": "PHC",
-              "dials": 8,
-              "connects": 4,
-              "bookings": 1,
-              "connectRate": 0.5
-            },
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WPB",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            },
-            {
-              "key": "ACG",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-14T21:37:25.248000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+16292964234",
           "state": "TN",
           "dials": 18,
@@ -26505,6 +26400,52 @@
             }
           ],
           "lastUsed": "2026-12-12T15:16:30.552000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+13053767715",
+          "state": "FL",
+          "dials": 17,
+          "attempts": 4,
+          "connects": 7,
+          "connectRate": 0.4118,
+          "bookings": 1,
+          "bookRate": 0.1429,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 7,
+          "talkTimeSec": 750,
+          "avgDurationSec": 56.57142857142857,
+          "setters": 4,
+          "clientCount": 3,
+          "topClient": "PHC",
+          "clients": [
+            {
+              "key": "PHC",
+              "dials": 8,
+              "connects": 4,
+              "bookings": 1,
+              "connectRate": 0.5
+            },
+            {
+              "key": "WPB",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            },
+            {
+              "key": "ACG",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-14T21:37:25.248000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -26720,45 +26661,6 @@
           }
         },
         {
-          "number": "+12484539294",
-          "state": "MI",
-          "dials": 13,
-          "attempts": 2,
-          "connects": 1,
-          "connectRate": 0.0769,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 12,
-          "failRate": 0.9231,
-          "inbound": 1,
-          "talkTimeSec": 38,
-          "avgDurationSec": 38.0,
-          "setters": 2,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 12,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "SHH",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-03T22:07:18.326000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+16513689574",
           "state": "MN",
           "dials": 12,
@@ -26947,98 +26849,6 @@
           }
         },
         {
-          "number": "+12138109579",
-          "state": "CA",
-          "dials": 7,
-          "attempts": 6,
-          "connects": 1,
-          "connectRate": 0.1429,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.1429,
-          "inbound": 2,
-          "talkTimeSec": 26,
-          "avgDurationSec": 9.0,
-          "setters": 2,
-          "clientCount": 4,
-          "topClient": "PIC",
-          "clients": [
-            {
-              "key": "PIC",
-              "dials": 3,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.3333
-            },
-            {
-              "key": "PCA",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WCC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-18T21:20:45.376000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+14752711843",
-          "state": "CT",
-          "dials": 7,
-          "attempts": 5,
-          "connects": 4,
-          "connectRate": 0.5714,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.1429,
-          "inbound": 3,
-          "talkTimeSec": 1634,
-          "avgDurationSec": 328.8,
-          "setters": 4,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 5,
-              "connects": 3,
-              "bookings": 0,
-              "connectRate": 0.6
-            },
-            {
-              "key": "AVA",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-10T18:56:03.542000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+18187226751",
           "state": "CA",
           "dials": 7,
@@ -27089,6 +26899,91 @@
           "topClient": null,
           "clients": [],
           "lastUsed": "2026-10-07T13:02:48.520000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+12138109579",
+          "state": "CA",
+          "dials": 6,
+          "attempts": 5,
+          "connects": 1,
+          "connectRate": 0.1667,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 26,
+          "avgDurationSec": 9.0,
+          "setters": 2,
+          "clientCount": 3,
+          "topClient": "PIC",
+          "clients": [
+            {
+              "key": "PIC",
+              "dials": 3,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.3333
+            },
+            {
+              "key": "PCA",
+              "dials": 2,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "WCC",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-18T21:20:45.376000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+14752711843",
+          "state": "CT",
+          "dials": 6,
+          "attempts": 4,
+          "connects": 4,
+          "connectRate": 0.6667,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 1634,
+          "avgDurationSec": 328.8,
+          "setters": 4,
+          "clientCount": 2,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 4,
+              "connects": 3,
+              "bookings": 0,
+              "connectRate": 0.75
+            },
+            {
+              "key": "AVA",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-10T18:56:03.542000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -27453,45 +27348,6 @@
           }
         },
         {
-          "number": "+18135928641",
-          "state": "FL",
-          "dials": 3,
-          "attempts": 3,
-          "connects": 1,
-          "connectRate": 0.3333,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.3333,
-          "inbound": 2,
-          "talkTimeSec": 274,
-          "avgDurationSec": 143.0,
-          "setters": 3,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "SHH",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-09T15:53:52.250000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+15055884959",
           "state": "NM",
           "dials": 3,
@@ -27753,6 +27609,38 @@
           }
         },
         {
+          "number": "+18325832084",
+          "state": "TX",
+          "dials": 2,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 0.5,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 23,
+          "avgDurationSec": 18.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 2,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.5
+            }
+          ],
+          "lastUsed": "2026-12-02T23:35:44.846000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+18182084818",
           "state": "CA",
           "dials": 2,
@@ -27818,38 +27706,6 @@
             }
           ],
           "lastUsed": "2026-12-01T22:49:22.640000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+14406400329",
-          "state": "OH",
-          "dials": 2,
-          "attempts": 2,
-          "connects": 0,
-          "connectRate": 0.0,
-          "bookings": 0,
-          "bookRate": null,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 0,
-          "talkTimeSec": 0,
-          "avgDurationSec": null,
-          "setters": 1,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-09-01T18:13:31.321000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -27976,6 +27832,38 @@
           }
         },
         {
+          "number": "+18135928641",
+          "state": "FL",
+          "dials": 1,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 1.0,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 274,
+          "avgDurationSec": 274.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "SHH",
+          "clients": [
+            {
+              "key": "SHH",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-09T15:53:52.250000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+18577660118",
           "state": "MA",
           "dials": 1,
@@ -28002,6 +27890,38 @@
             }
           ],
           "lastUsed": "2026-12-04T15:09:46.842000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+12484539294",
+          "state": "MI",
+          "dials": 1,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 1.0,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 1,
+          "talkTimeSec": 38,
+          "avgDurationSec": 38.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "SHH",
+          "clients": [
+            {
+              "key": "SHH",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-03T22:07:18.326000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -28090,38 +28010,6 @@
           "topClient": null,
           "clients": [],
           "lastUsed": "2026-11-29T19:24:39.626000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+18582890320",
-          "state": "CA",
-          "dials": 1,
-          "attempts": 1,
-          "connects": 0,
-          "connectRate": 0.0,
-          "bookings": 0,
-          "bookRate": null,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 0,
-          "talkTimeSec": 0,
-          "avgDurationSec": null,
-          "setters": 1,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-09-05T01:42:31.038000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -28686,23 +28574,23 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 5033,
+          "leadsAtRisk": 4841,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1401 leads unworked past the SLA",
+          "headline": "1417 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1401,
+          "leadsAtRisk": 1417,
           "rank": 2
         },
         {
           "severity": "warn",
           "headline": "Sarah is over the speed-to-lead SLA",
-          "detail": "Median speed to lead is 547.0 minutes.",
+          "detail": "Median speed to lead is 551.0 minutes.",
           "metric": "speedToLeadMedianMin",
-          "leadsAtRisk": 395,
+          "leadsAtRisk": 387,
           "rank": 3
         },
         {
@@ -28717,12 +28605,12 @@
       "prevDateRange": "01 Jan 2025 to 21 Dec 2025",
       "deltas": {
         "leadsToday": {
-          "cur": 0,
+          "cur": 2,
           "prev": 0,
           "pct": null
         },
         "leadsInRange": {
-          "cur": 7178,
+          "cur": 7194,
           "prev": 0,
           "pct": null
         },
@@ -28732,22 +28620,22 @@
           "pct": 0.0
         },
         "unworkedNow": {
-          "cur": 1401,
+          "cur": 1417,
           "prev": 0,
           "pct": null
         },
         "unworkedPastSla": {
-          "cur": 1401,
+          "cur": 1417,
           "prev": 0,
           "pct": null
         },
         "speedToLeadMedianMin": {
-          "cur": 686.0,
+          "cur": 685.0,
           "prev": null,
           "pct": null
         },
         "dayOneCoverage": {
-          "cur": 0.7735,
+          "cur": 0.7718,
           "prev": null,
           "pct": null
         },
@@ -28762,17 +28650,17 @@
           "pct": 0.0
         },
         "dialsLogged": {
-          "cur": 9895,
+          "cur": 9252,
           "prev": null,
           "pct": null
         },
         "attemptsDialed": {
-          "cur": 1924,
+          "cur": 1868,
           "prev": null,
           "pct": null
         },
         "connectsInRange": {
-          "cur": 5033,
+          "cur": 4841,
           "prev": 0,
           "pct": null
         },
@@ -28782,27 +28670,27 @@
           "pct": null
         },
         "leadToConnectPct": {
-          "cur": 0.5086,
+          "cur": 0.5232,
           "prev": null,
           "pct": null
         },
         "droppedCalls": {
-          "cur": 590,
+          "cur": 456,
           "prev": null,
           "pct": null
         },
         "talkTimeSec": {
-          "cur": 434837,
+          "cur": 423632,
           "prev": null,
           "pct": null
         },
         "avgDialDurationSec": {
-          "cur": 51,
+          "cur": 52,
           "prev": null,
           "pct": null
         },
         "avgConnectDurationSec": {
-          "cur": 82,
+          "cur": 83,
           "prev": null,
           "pct": null
         }
@@ -28812,32 +28700,32 @@
       "dateRange": "01 Jan 2000 to 21 Dec 2026",
       "windowDays": 9851,
       "floor": {
-        "leadsToday": 0,
-        "leadsInRange": 7178,
+        "leadsToday": 2,
+        "leadsInRange": 7194,
         "introsBookedToday": 16,
         "introsBookedInRange": 1452,
-        "unworkedNow": 1401,
-        "unworkedPastSla": 1401,
-        "speedToLeadMedianMin": 686.0,
-        "dayOneCoverage": 0.7735,
+        "unworkedNow": 1417,
+        "unworkedPastSla": 1417,
+        "speedToLeadMedianMin": 685.0,
+        "dayOneCoverage": 0.7718,
         "formCompliance": 0.0,
-        "dialsLogged": 9895,
-        "attemptsDialed": 1924,
-        "connectsInRange": 5033,
+        "dialsLogged": 9252,
+        "attemptsDialed": 1868,
+        "connectsInRange": 4841,
         "bookings": 1452,
-        "leadToConnectPct": 0.5086,
-        "droppedCalls": 590,
-        "talkTimeSec": 434837,
-        "avgDialDurationSec": 51,
-        "avgConnectDurationSec": 82,
-        "completedCalls": 8689,
+        "leadToConnectPct": 0.5232,
+        "droppedCalls": 456,
+        "talkTimeSec": 423632,
+        "avgDialDurationSec": 52,
+        "avgConnectDurationSec": 83,
+        "completedCalls": 8227,
         "attemptsLogged": 1,
         "attemptIntegrity": null,
         "queue": {
-          "p1": 67,
-          "p2": 104,
-          "p3": 1073,
-          "p4": 888
+          "p1": 61,
+          "p2": 112,
+          "p3": 1082,
+          "p4": 890
         },
         "onFloorNow": null
       },
@@ -28849,17 +28737,17 @@
           "active": true,
           "leads": 281,
           "worked": 281,
-          "contacted": 177,
+          "contacted": 175,
           "booked": 88,
           "shows": 0,
           "workedPct": 1.0,
-          "connectRate": 0.6299,
-          "bookRate": 0.4972,
+          "connectRate": 0.6228,
+          "bookRate": 0.5029,
           "showRate": 0.0,
           "speedToLeadMedianMin": 0.0,
           "lags": {
             "leadToFirstAttempt": 0.0,
-            "leadToConnect": 120.0,
+            "leadToConnect": 156.0,
             "connectToBooked": 24.0,
             "bookedToHeld": null
           }
@@ -29684,17 +29572,17 @@
           "name": "Sarah",
           "sidUserId": "ZyhQdAjohLeWSM9i0d3T",
           "role": null,
-          "assigned": 395,
-          "attempts": 2842,
-          "dials": 2842,
-          "connects": 1816,
-          "connectRate": 0.639,
-          "talkTimeSec": 110723,
+          "assigned": 387,
+          "attempts": 2627,
+          "dials": 2627,
+          "connects": 1755,
+          "connectRate": 0.6681,
+          "talkTimeSec": 108788,
           "booked": 428,
-          "bookRate": 0.2357,
+          "bookRate": 0.2439,
           "shows": null,
           "showRate": null,
-          "speedToLeadMedianMin": 547.0,
+          "speedToLeadMedianMin": 551.0,
           "formsSubmitted": null,
           "formCompliance": 0.0,
           "dayOneCoverage": null,
@@ -29708,11 +29596,11 @@
           "sidUserId": "QCFNWQLCH2ihwmiNVpxi",
           "role": null,
           "assigned": 153,
-          "attempts": 320,
-          "dials": 320,
+          "attempts": 318,
+          "dials": 318,
           "connects": 234,
-          "connectRate": 0.7312,
-          "talkTimeSec": 23710,
+          "connectRate": 0.7358,
+          "talkTimeSec": 23691,
           "booked": 98,
           "bookRate": 0.4188,
           "shows": null,
@@ -29778,43 +29666,43 @@
           "name": "Emma A",
           "userId": "pzeMaTtiI7vnhomwOwYW",
           "named": true,
-          "dials": 2540,
-          "connects": 927
-        },
-        {
-          "name": "Mary Lim",
-          "userId": "bYLYdQbnXPT1Y1y2NtlE",
-          "named": true,
-          "dials": 2129,
-          "connects": 1390
+          "dials": 2441,
+          "connects": 897
         },
         {
           "name": "Maya Ahmed",
           "userId": "JWCZpIdcMd6aAHzW6laO",
           "named": true,
-          "dials": 1954,
-          "connects": 624
+          "dials": 1923,
+          "connects": 617
+        },
+        {
+          "name": "Mary Lim",
+          "userId": "bYLYdQbnXPT1Y1y2NtlE",
+          "named": true,
+          "dials": 1864,
+          "connects": 1302
         },
         {
           "name": "Hazel Salvador",
           "userId": "bp7DRIU4662R75YdBqtk",
           "named": true,
-          "dials": 35,
-          "connects": 12
+          "dials": 19,
+          "connects": 9
         },
         {
           "name": "Unknown user (HNYZbz\u2026)",
           "userId": "HNYZbzBXUZ6aAMewDmH3",
           "named": false,
-          "dials": 24,
-          "connects": 12
+          "dials": 17,
+          "connects": 10
         },
         {
           "name": "Unknown user (nWmmFY\u2026)",
           "userId": "nWmmFYyRiOKEDbuCbO4B",
           "named": false,
-          "dials": 24,
-          "connects": 7
+          "dials": 16,
+          "connects": 6
         },
         {
           "name": "May Paula",
@@ -29893,8 +29781,8 @@
           65,
           57,
           42,
-          71,
-          0
+          85,
+          2
         ],
         "worked": [
           46,
@@ -30123,17 +30011,17 @@
           1
         ],
         "totals": {
-          "dials": 9895,
-          "attempts": 1924,
-          "connects": 5033,
-          "dropped": 590,
+          "dials": 9252,
+          "attempts": 1868,
+          "connects": 4841,
+          "dropped": 456,
           "bookings": 1452
         },
         "rates": {
-          "connectRate": 0.5086,
-          "answerRate": 0.8781,
-          "dropRate": 0.0596,
-          "bookingRate": 0.2885
+          "connectRate": 0.5232,
+          "answerRate": 0.8892,
+          "dropRate": 0.0493,
+          "bookingRate": 0.2999
         }
       },
       "numbers": [
@@ -30210,38 +30098,6 @@
             }
           ],
           "lastUsed": "2026-12-21T00:02:23.845000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
-          "number": "+19515015234",
-          "state": "CA",
-          "dials": 492,
-          "attempts": 72,
-          "connects": 188,
-          "connectRate": 0.3821,
-          "bookings": 1,
-          "bookRate": 0.0053,
-          "failed": 90,
-          "failRate": 0.1829,
-          "inbound": 52,
-          "talkTimeSec": 8203,
-          "avgDurationSec": 29.006410256410255,
-          "setters": 8,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 492,
-              "connects": 188,
-              "bookings": 1,
-              "connectRate": 0.3821
-            }
-          ],
-          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -31103,38 +30959,6 @@
           }
         },
         {
-          "number": "+18325832084",
-          "state": "TX",
-          "dials": 146,
-          "attempts": 34,
-          "connects": 38,
-          "connectRate": 0.2603,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 21,
-          "failRate": 0.1438,
-          "inbound": 5,
-          "talkTimeSec": 2754,
-          "avgDurationSec": 34.30434782608695,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 146,
-              "connects": 38,
-              "bookings": 0,
-              "connectRate": 0.2603
-            }
-          ],
-          "lastUsed": "2026-12-02T23:35:44.846000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+19419467336",
           "state": "FL",
           "dials": 144,
@@ -31291,59 +31115,6 @@
           }
         },
         {
-          "number": "+12135296780",
-          "state": "CA",
-          "dials": 128,
-          "attempts": 30,
-          "connects": 50,
-          "connectRate": 0.3906,
-          "bookings": 2,
-          "bookRate": 0.04,
-          "failed": 24,
-          "failRate": 0.1875,
-          "inbound": 10,
-          "talkTimeSec": 2587,
-          "avgDurationSec": 37.16438356164384,
-          "setters": 6,
-          "clientCount": 4,
-          "topClient": "HHA",
-          "clients": [
-            {
-              "key": "HHA",
-              "dials": 90,
-              "connects": 44,
-              "bookings": 2,
-              "connectRate": 0.4889
-            },
-            {
-              "key": "RHC",
-              "dials": 29,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.0345
-            },
-            {
-              "key": "WCC",
-              "dials": 2,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.5
-            },
-            {
-              "key": "APV",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-19T22:16:43.393000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+17739856502",
           "state": "IL",
           "dials": 126,
@@ -31392,19 +31163,19 @@
         {
           "number": "+19298285059",
           "state": "NY",
-          "dials": 124,
-          "attempts": 24,
-          "connects": 53,
-          "connectRate": 0.4274,
+          "dials": 123,
+          "attempts": 23,
+          "connects": 52,
+          "connectRate": 0.4228,
           "bookings": 3,
-          "bookRate": 0.0566,
+          "bookRate": 0.0577,
           "failed": 0,
           "failRate": 0.0,
           "inbound": 36,
-          "talkTimeSec": 6072,
-          "avgDurationSec": 58.0,
+          "talkTimeSec": 6048,
+          "avgDurationSec": 58.30909090909091,
           "setters": 7,
-          "clientCount": 3,
+          "clientCount": 2,
           "topClient": "GXY",
           "clients": [
             {
@@ -31420,13 +31191,6 @@
               "connects": 5,
               "bookings": 1,
               "connectRate": 0.5556
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
             }
           ],
           "lastUsed": "2026-12-12T17:45:29.445000+00:00",
@@ -31761,66 +31525,6 @@
           }
         },
         {
-          "number": "+17727580482",
-          "state": "FL",
-          "dials": 103,
-          "attempts": 34,
-          "connects": 55,
-          "connectRate": 0.534,
-          "bookings": 6,
-          "bookRate": 0.1091,
-          "failed": 10,
-          "failRate": 0.0971,
-          "inbound": 19,
-          "talkTimeSec": 7314,
-          "avgDurationSec": 87.01162790697674,
-          "setters": 5,
-          "clientCount": 5,
-          "topClient": "AMN",
-          "clients": [
-            {
-              "key": "AMN",
-              "dials": 93,
-              "connects": 52,
-              "bookings": 6,
-              "connectRate": 0.5591
-            },
-            {
-              "key": "ZZZ",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WPB",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            },
-            {
-              "key": "FTV",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "PHC",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+14257286569",
           "state": "WA",
           "dials": 103,
@@ -31888,6 +31592,66 @@
           }
         },
         {
+          "number": "+17727580482",
+          "state": "FL",
+          "dials": 103,
+          "attempts": 34,
+          "connects": 55,
+          "connectRate": 0.534,
+          "bookings": 6,
+          "bookRate": 0.1091,
+          "failed": 10,
+          "failRate": 0.0971,
+          "inbound": 19,
+          "talkTimeSec": 7314,
+          "avgDurationSec": 87.01162790697674,
+          "setters": 5,
+          "clientCount": 5,
+          "topClient": "AMN",
+          "clients": [
+            {
+              "key": "AMN",
+              "dials": 93,
+              "connects": 52,
+              "bookings": 6,
+              "connectRate": 0.5591
+            },
+            {
+              "key": "ZZZ",
+              "dials": 2,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "WPB",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            },
+            {
+              "key": "FTV",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "PHC",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-20T17:17:15.656000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+12287071680",
           "state": "MS",
           "dials": 100,
@@ -31942,6 +31706,52 @@
             }
           ],
           "lastUsed": "2026-12-19T19:06:56.466000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+12135296780",
+          "state": "CA",
+          "dials": 99,
+          "attempts": 19,
+          "connects": 49,
+          "connectRate": 0.4949,
+          "bookings": 2,
+          "bookRate": 0.0408,
+          "failed": 14,
+          "failRate": 0.1414,
+          "inbound": 10,
+          "talkTimeSec": 2510,
+          "avgDurationSec": 38.865671641791046,
+          "setters": 6,
+          "clientCount": 3,
+          "topClient": "HHA",
+          "clients": [
+            {
+              "key": "HHA",
+              "dials": 90,
+              "connects": 44,
+              "bookings": 2,
+              "connectRate": 0.4889
+            },
+            {
+              "key": "WCC",
+              "dials": 2,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.5
+            },
+            {
+              "key": "APV",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-19T22:16:43.393000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -32288,45 +32098,6 @@
           }
         },
         {
-          "number": "+14159156144",
-          "state": "CA",
-          "dials": 78,
-          "attempts": 10,
-          "connects": 48,
-          "connectRate": 0.6154,
-          "bookings": 1,
-          "bookRate": 0.0208,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 9,
-          "talkTimeSec": 3020,
-          "avgDurationSec": 42.78378378378378,
-          "setters": 5,
-          "clientCount": 2,
-          "topClient": "CBS",
-          "clients": [
-            {
-              "key": "CBS",
-              "dials": 75,
-              "connects": 48,
-              "bookings": 1,
-              "connectRate": 0.64
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-16T00:51:07.196000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+15125467176",
           "state": "TX",
           "dials": 78,
@@ -32385,6 +32156,38 @@
             }
           ],
           "lastUsed": "2026-12-20T23:45:59.801000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+14159156144",
+          "state": "CA",
+          "dials": 77,
+          "attempts": 9,
+          "connects": 48,
+          "connectRate": 0.6234,
+          "bookings": 1,
+          "bookRate": 0.0208,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 9,
+          "talkTimeSec": 3020,
+          "avgDurationSec": 42.78378378378378,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "CBS",
+          "clients": [
+            {
+              "key": "CBS",
+              "dials": 75,
+              "connects": 48,
+              "bookings": 1,
+              "connectRate": 0.64
+            }
+          ],
+          "lastUsed": "2026-12-16T00:51:07.196000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -32642,38 +32445,6 @@
           }
         },
         {
-          "number": "+12484793505",
-          "state": "MI",
-          "dials": 61,
-          "attempts": 11,
-          "connects": 37,
-          "connectRate": 0.6066,
-          "bookings": 1,
-          "bookRate": 0.027,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 3,
-          "talkTimeSec": 1742,
-          "avgDurationSec": 31.081967213114755,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "CCS",
-          "clients": [
-            {
-              "key": "CCS",
-              "dials": 61,
-              "connects": 37,
-              "bookings": 1,
-              "connectRate": 0.6066
-            }
-          ],
-          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+18162969981",
           "state": "MO",
           "dials": 61,
@@ -32700,6 +32471,38 @@
             }
           ],
           "lastUsed": "2026-12-09T19:20:29.173000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+12484793505",
+          "state": "MI",
+          "dials": 60,
+          "attempts": 10,
+          "connects": 36,
+          "connectRate": 0.6,
+          "bookings": 1,
+          "bookRate": 0.0278,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 1392,
+          "avgDurationSec": 25.766666666666666,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "CCS",
+          "clients": [
+            {
+              "key": "CCS",
+              "dials": 60,
+              "connects": 36,
+              "bookings": 1,
+              "connectRate": 0.6
+            }
+          ],
+          "lastUsed": "2026-12-11T17:24:22.730000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -33178,6 +32981,38 @@
           }
         },
         {
+          "number": "+19515015234",
+          "state": "CA",
+          "dials": 48,
+          "attempts": 18,
+          "connects": 37,
+          "connectRate": 0.7708,
+          "bookings": 1,
+          "bookRate": 0.027,
+          "failed": 2,
+          "failRate": 0.0417,
+          "inbound": 38,
+          "talkTimeSec": 1837,
+          "avgDurationSec": 42.63636363636363,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 48,
+              "connects": 37,
+              "bookings": 1,
+              "connectRate": 0.7708
+            }
+          ],
+          "lastUsed": "2026-12-11T00:24:35.676000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
           "number": "+13213524912",
           "state": "FL",
           "dials": 42,
@@ -33281,38 +33116,6 @@
           }
         },
         {
-          "number": "+13513008047",
-          "state": "MA",
-          "dials": 30,
-          "attempts": 9,
-          "connects": 15,
-          "connectRate": 0.5,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.0333,
-          "inbound": 5,
-          "talkTimeSec": 1376,
-          "avgDurationSec": 50.48275862068966,
-          "setters": 5,
-          "clientCount": 1,
-          "topClient": "SNH",
-          "clients": [
-            {
-              "key": "SNH",
-              "dials": 30,
-              "connects": 15,
-              "bookings": 0,
-              "connectRate": 0.5
-            }
-          ],
-          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
-          "health": {
-            "band": "good",
-            "label": "Healthy"
-          }
-        },
-        {
           "number": "+16283486659",
           "state": "CA",
           "dials": 29,
@@ -33339,6 +33142,38 @@
             }
           ],
           "lastUsed": "2026-12-17T19:21:05.627000+00:00",
+          "health": {
+            "band": "good",
+            "label": "Healthy"
+          }
+        },
+        {
+          "number": "+13513008047",
+          "state": "MA",
+          "dials": 29,
+          "attempts": 8,
+          "connects": 14,
+          "connectRate": 0.4828,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 1,
+          "failRate": 0.0345,
+          "inbound": 5,
+          "talkTimeSec": 970,
+          "avgDurationSec": 37.785714285714285,
+          "setters": 5,
+          "clientCount": 1,
+          "topClient": "SNH",
+          "clients": [
+            {
+              "key": "SNH",
+              "dials": 29,
+              "connects": 14,
+              "bookings": 0,
+              "connectRate": 0.4828
+            }
+          ],
+          "lastUsed": "2026-11-29T23:33:13.906000+00:00",
           "health": {
             "band": "good",
             "label": "Healthy"
@@ -33471,10 +33306,10 @@
         {
           "number": "+16267142414",
           "state": "CA",
-          "dials": 22,
-          "attempts": 5,
+          "dials": 21,
+          "attempts": 4,
           "connects": 2,
-          "connectRate": 0.0909,
+          "connectRate": 0.0952,
           "bookings": 0,
           "bookRate": 0.0,
           "failed": 0,
@@ -33483,7 +33318,7 @@
           "talkTimeSec": 66,
           "avgDurationSec": 10.833333333333334,
           "setters": 7,
-          "clientCount": 4,
+          "clientCount": 3,
           "topClient": "PCA",
           "clients": [
             {
@@ -33503,13 +33338,6 @@
             {
               "key": "HHA",
               "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
               "connects": 0,
               "bookings": 0,
               "connectRate": 0.0
@@ -33671,59 +33499,6 @@
           }
         },
         {
-          "number": "+13053767715",
-          "state": "FL",
-          "dials": 19,
-          "attempts": 5,
-          "connects": 7,
-          "connectRate": 0.3684,
-          "bookings": 1,
-          "bookRate": 0.1429,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 8,
-          "talkTimeSec": 750,
-          "avgDurationSec": 53.46666666666667,
-          "setters": 4,
-          "clientCount": 4,
-          "topClient": "PHC",
-          "clients": [
-            {
-              "key": "PHC",
-              "dials": 8,
-              "connects": 4,
-              "bookings": 1,
-              "connectRate": 0.5
-            },
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WPB",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            },
-            {
-              "key": "ACG",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-14T21:37:25.248000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+16292964234",
           "state": "TN",
           "dials": 18,
@@ -33803,6 +33578,52 @@
             }
           ],
           "lastUsed": "2026-12-12T15:16:30.552000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+13053767715",
+          "state": "FL",
+          "dials": 17,
+          "attempts": 4,
+          "connects": 7,
+          "connectRate": 0.4118,
+          "bookings": 1,
+          "bookRate": 0.1429,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 8,
+          "talkTimeSec": 750,
+          "avgDurationSec": 56.57142857142857,
+          "setters": 4,
+          "clientCount": 3,
+          "topClient": "PHC",
+          "clients": [
+            {
+              "key": "PHC",
+              "dials": 8,
+              "connects": 4,
+              "bookings": 1,
+              "connectRate": 0.5
+            },
+            {
+              "key": "WPB",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            },
+            {
+              "key": "ACG",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-14T21:37:25.248000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -34018,45 +33839,6 @@
           }
         },
         {
-          "number": "+12484539294",
-          "state": "MI",
-          "dials": 13,
-          "attempts": 2,
-          "connects": 1,
-          "connectRate": 0.0769,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 12,
-          "failRate": 0.9231,
-          "inbound": 1,
-          "talkTimeSec": 38,
-          "avgDurationSec": 38.0,
-          "setters": 2,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 12,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "SHH",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-03T22:07:18.326000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+16513689574",
           "state": "MN",
           "dials": 12,
@@ -34245,98 +34027,6 @@
           }
         },
         {
-          "number": "+12138109579",
-          "state": "CA",
-          "dials": 7,
-          "attempts": 6,
-          "connects": 1,
-          "connectRate": 0.1429,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.1429,
-          "inbound": 2,
-          "talkTimeSec": 26,
-          "avgDurationSec": 9.0,
-          "setters": 2,
-          "clientCount": 4,
-          "topClient": "PIC",
-          "clients": [
-            {
-              "key": "PIC",
-              "dials": 3,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 0.3333
-            },
-            {
-              "key": "PCA",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "WCC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-12-18T21:20:45.376000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+14752711843",
-          "state": "CT",
-          "dials": 7,
-          "attempts": 5,
-          "connects": 4,
-          "connectRate": 0.5714,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.1429,
-          "inbound": 3,
-          "talkTimeSec": 1634,
-          "avgDurationSec": 328.8,
-          "setters": 4,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 5,
-              "connects": 3,
-              "bookings": 0,
-              "connectRate": 0.6
-            },
-            {
-              "key": "AVA",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-10T18:56:03.542000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+18187226751",
           "state": "CA",
           "dials": 7,
@@ -34387,6 +34077,91 @@
           "topClient": null,
           "clients": [],
           "lastUsed": "2026-10-07T13:02:48.520000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+12138109579",
+          "state": "CA",
+          "dials": 6,
+          "attempts": 5,
+          "connects": 1,
+          "connectRate": 0.1667,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 26,
+          "avgDurationSec": 9.0,
+          "setters": 2,
+          "clientCount": 3,
+          "topClient": "PIC",
+          "clients": [
+            {
+              "key": "PIC",
+              "dials": 3,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.3333
+            },
+            {
+              "key": "PCA",
+              "dials": 2,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            },
+            {
+              "key": "WCC",
+              "dials": 1,
+              "connects": 0,
+              "bookings": 0,
+              "connectRate": 0.0
+            }
+          ],
+          "lastUsed": "2026-12-18T21:20:45.376000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+14752711843",
+          "state": "CT",
+          "dials": 6,
+          "attempts": 4,
+          "connects": 4,
+          "connectRate": 0.6667,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 3,
+          "talkTimeSec": 1634,
+          "avgDurationSec": 328.8,
+          "setters": 4,
+          "clientCount": 2,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 4,
+              "connects": 3,
+              "bookings": 0,
+              "connectRate": 0.75
+            },
+            {
+              "key": "AVA",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-10T18:56:03.542000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -34751,45 +34526,6 @@
           }
         },
         {
-          "number": "+18135928641",
-          "state": "FL",
-          "dials": 3,
-          "attempts": 3,
-          "connects": 1,
-          "connectRate": 0.3333,
-          "bookings": 0,
-          "bookRate": 0.0,
-          "failed": 1,
-          "failRate": 0.3333,
-          "inbound": 2,
-          "talkTimeSec": 274,
-          "avgDurationSec": 143.0,
-          "setters": 3,
-          "clientCount": 2,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            },
-            {
-              "key": "SHH",
-              "dials": 1,
-              "connects": 1,
-              "bookings": 0,
-              "connectRate": 1.0
-            }
-          ],
-          "lastUsed": "2026-12-09T15:53:52.250000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
           "number": "+15055884959",
           "state": "NM",
           "dials": 3,
@@ -35051,6 +34787,38 @@
           }
         },
         {
+          "number": "+18325832084",
+          "state": "TX",
+          "dials": 2,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 0.5,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 23,
+          "avgDurationSec": 18.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "RHC",
+          "clients": [
+            {
+              "key": "RHC",
+              "dials": 2,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 0.5
+            }
+          ],
+          "lastUsed": "2026-12-02T23:35:44.846000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+18182084818",
           "state": "CA",
           "dials": 2,
@@ -35116,38 +34884,6 @@
             }
           ],
           "lastUsed": "2026-12-01T22:49:22.640000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+14406400329",
-          "state": "OH",
-          "dials": 2,
-          "attempts": 2,
-          "connects": 0,
-          "connectRate": 0.0,
-          "bookings": 0,
-          "bookRate": null,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 0,
-          "talkTimeSec": 0,
-          "avgDurationSec": null,
-          "setters": 1,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 2,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-09-01T18:13:31.321000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -35274,6 +35010,38 @@
           }
         },
         {
+          "number": "+18135928641",
+          "state": "FL",
+          "dials": 1,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 1.0,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 2,
+          "talkTimeSec": 274,
+          "avgDurationSec": 274.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "SHH",
+          "clients": [
+            {
+              "key": "SHH",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-09T15:53:52.250000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
           "number": "+18577660118",
           "state": "MA",
           "dials": 1,
@@ -35300,6 +35068,38 @@
             }
           ],
           "lastUsed": "2026-12-04T15:09:46.842000+00:00",
+          "health": {
+            "band": "unrated",
+            "label": "Too few dials"
+          }
+        },
+        {
+          "number": "+12484539294",
+          "state": "MI",
+          "dials": 1,
+          "attempts": 1,
+          "connects": 1,
+          "connectRate": 1.0,
+          "bookings": 0,
+          "bookRate": 0.0,
+          "failed": 0,
+          "failRate": 0.0,
+          "inbound": 1,
+          "talkTimeSec": 38,
+          "avgDurationSec": 38.0,
+          "setters": 1,
+          "clientCount": 1,
+          "topClient": "SHH",
+          "clients": [
+            {
+              "key": "SHH",
+              "dials": 1,
+              "connects": 1,
+              "bookings": 0,
+              "connectRate": 1.0
+            }
+          ],
+          "lastUsed": "2026-12-03T22:07:18.326000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -35388,38 +35188,6 @@
           "topClient": null,
           "clients": [],
           "lastUsed": "2026-11-29T19:24:39.626000+00:00",
-          "health": {
-            "band": "unrated",
-            "label": "Too few dials"
-          }
-        },
-        {
-          "number": "+18582890320",
-          "state": "CA",
-          "dials": 1,
-          "attempts": 1,
-          "connects": 0,
-          "connectRate": 0.0,
-          "bookings": 0,
-          "bookRate": null,
-          "failed": 0,
-          "failRate": 0.0,
-          "inbound": 0,
-          "talkTimeSec": 0,
-          "avgDurationSec": null,
-          "setters": 1,
-          "clientCount": 1,
-          "topClient": "RHC",
-          "clients": [
-            {
-              "key": "RHC",
-              "dials": 1,
-              "connects": 0,
-              "bookings": 0,
-              "connectRate": 0.0
-            }
-          ],
-          "lastUsed": "2026-09-05T01:42:31.038000+00:00",
           "health": {
             "band": "unrated",
             "label": "Too few dials"
@@ -35984,23 +35752,23 @@
           "headline": "Form compliance is 0 percent of connected calls",
           "detail": "Connected calls without an Intro Call Form make per-setter numbers understated.",
           "metric": "formCompliance",
-          "leadsAtRisk": 5033,
+          "leadsAtRisk": 4841,
           "rank": 1
         },
         {
           "severity": "alert",
-          "headline": "1401 leads unworked past the SLA",
+          "headline": "1417 leads unworked past the SLA",
           "detail": "Inside floor hours, past 30 minutes with zero attempts.",
           "metric": "unworkedPastSla",
-          "leadsAtRisk": 1401,
+          "leadsAtRisk": 1417,
           "rank": 2
         },
         {
           "severity": "warn",
           "headline": "Sarah is over the speed-to-lead SLA",
-          "detail": "Median speed to lead is 547.0 minutes.",
+          "detail": "Median speed to lead is 551.0 minutes.",
           "metric": "speedToLeadMedianMin",
-          "leadsAtRisk": 395,
+          "leadsAtRisk": 387,
           "rank": 3
         },
         {
@@ -36062,7 +35830,7 @@
       "dials": 215
     },
     "AEI": {
-      "contacts": 53,
+      "contacts": 54,
       "dials": 142
     },
     "AFM": {
@@ -36122,7 +35890,7 @@
       "dials": 87
     },
     "APV": {
-      "contacts": 117,
+      "contacts": 119,
       "dials": 627
     },
     "ASC": {
@@ -36146,7 +35914,7 @@
       "dials": 1044
     },
     "BHH": {
-      "contacts": 131,
+      "contacts": 132,
       "dials": 537
     },
     "CAH": {
@@ -36230,7 +35998,7 @@
       "dials": 185
     },
     "DTC": {
-      "contacts": 18,
+      "contacts": 20,
       "dials": 41
     },
     "EDV": {
@@ -36242,7 +36010,7 @@
       "dials": 2
     },
     "EHA": {
-      "contacts": 2,
+      "contacts": 4,
       "dials": 2
     },
     "EHC": {
@@ -36374,7 +36142,7 @@
       "dials": 292
     },
     "HOU": {
-      "contacts": 70,
+      "contacts": 72,
       "dials": 273
     },
     "HPH": {
@@ -36430,7 +36198,7 @@
       "dials": 909
     },
     "LVL": {
-      "contacts": 126,
+      "contacts": 128,
       "dials": 519
     },
     "MDC": {
@@ -36438,11 +36206,11 @@
       "dials": 0
     },
     "MYG": {
-      "contacts": 71,
+      "contacts": 72,
       "dials": 292
     },
     "NED": {
-      "contacts": 14,
+      "contacts": 16,
       "dials": 11
     },
     "NJB": {
@@ -36502,7 +36270,7 @@
       "dials": 204
     },
     "PHS": {
-      "contacts": 40,
+      "contacts": 42,
       "dials": 112
     },
     "PIC": {
@@ -36618,7 +36386,7 @@
       "dials": 21
     },
     "SYG": {
-      "contacts": 6,
+      "contacts": 7,
       "dials": 27
     },
     "SYH": {
@@ -36666,7 +36434,7 @@
       "dials": 727
     },
     "WSF": {
-      "contacts": 14,
+      "contacts": 16,
       "dials": 54
     },
     "ZRG": {
